@@ -1,0 +1,4332 @@
+{
+  "files": {
+    "dispatch.py": "a8afe3b1d7e2d25e7c2830c056a6ed9b192232164a0f2b7440540fdb7ffece92",
+    "worker.py": "38627738460b87ee94512aba75b9eab6a61525380f9e48639ec43497cb11677b",
+    "cost.py": "a5912c77e1c70c9f69d227febc7a7a3f7051f47a04d0346ec3d5cfb7e3caf978",
+    "space.py": "4c13586e633756cb928a31e31912c97ea39056108a7a4bfd77be1df1a682bb6d",
+    "run015.py": "6e3934755ea35a536f13cfe1b66bb226a8ee8c47d65bf8a1da6e2278c7416e96",
+    "vf011_fixed.zip": "1f878d4eb86193f49ce737887c75eb8bf887288af3a80a50620c4c96f2dc85ad"
+  },
+  "cases": {
+    "silu_128_2048": {
+      "coordinate": [
+        "silu",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30111,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 2048,
+            "TASKS": 128,
+            "grid": [
+              56,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "structure",
+        "parallel",
+        "p0"
+      ]
+    },
+    "gelu_tanh_128_2048": {
+      "coordinate": [
+        "gelu_tanh",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30112,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 2048,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "structure",
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "swiglu_128_2048": {
+      "coordinate": [
+        "swiglu",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30113,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 8,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 8,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 8,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "structure",
+        "fixed"
+      ]
+    },
+    "sigmoid_128_2048": {
+      "coordinate": [
+        "sigmoid",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30114,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 4096,
+            "grid": [
+              64,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "relu_128_2048": {
+      "coordinate": [
+        "relu",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30115,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 4096,
+            "grid": [
+              64,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "softmax_128_2048": {
+      "coordinate": [
+        "softmax",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30116,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 2
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_COLS": 2048
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "log_softmax_128_2048": {
+      "coordinate": [
+        "log_softmax",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30117,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 16,
+            "workers": 16,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 8
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 16,
+            "workers": 16,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 8
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              64,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 8
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "rmsnorm_affine_128_2048": {
+      "coordinate": [
+        "rmsnorm_affine",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30118,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 16,
+            "workers": 16,
+            "rows": 8,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 16,
+            "workers": 16,
+            "rows": 8,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0",
+        "parallel"
+      ]
+    },
+    "layernorm_128_2048": {
+      "coordinate": [
+        "layernorm",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30119,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 32,
+            "workers": 32,
+            "rows": 4,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 32,
+            "workers": 32,
+            "rows": 4,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "residual_layernorm_128_2048": {
+      "coordinate": [
+        "residual_layernorm",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30120,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 32,
+            "workers": 32,
+            "rows": 4,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 32,
+            "workers": 32,
+            "rows": 4,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0",
+        "parallel"
+      ]
+    },
+    "groupnorm_128_2048": {
+      "coordinate": [
+        "groupnorm",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30121,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "rope_128_2048": {
+      "coordinate": [
+        "rope",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30122,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "sum_reduce_128_2048": {
+      "coordinate": [
+        "sum_reduce",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30123,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "embedding_128_2048": {
+      "coordinate": [
+        "embedding",
+        128,
+        2048
+      ],
+      "device": "1",
+      "seed": 30124,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 128,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "silu_512_8192": {
+      "coordinate": [
+        "silu",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30125,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 2048,
+            "TASKS": 2048,
+            "grid": [
+              56,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 2048,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "structure",
+        "fixed",
+        "p0",
+        "parallel"
+      ]
+    },
+    "gelu_tanh_512_8192": {
+      "coordinate": [
+        "gelu_tanh",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30126,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 2048,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 2048,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "structure",
+        "fixed",
+        "p0"
+      ]
+    },
+    "swiglu_512_8192": {
+      "coordinate": [
+        "swiglu",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30127,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 32,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 32,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 32,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        }
+      },
+      "compile_order": [
+        "structure",
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "sigmoid_512_8192": {
+      "coordinate": [
+        "sigmoid",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30128,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 8192,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 8192,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 4096,
+            "grid": [
+              1024,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "relu_512_8192": {
+      "coordinate": [
+        "relu",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30129,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 8192,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 8192,
+            "workers": 56,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 4096,
+            "grid": [
+              1024,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1024,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "softmax_512_8192": {
+      "coordinate": [
+        "softmax",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30130,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 8
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_COLS": 2048
+          },
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 4
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "log_softmax_512_8192": {
+      "coordinate": [
+        "log_softmax",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30131,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 32
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 64,
+            "workers": 56,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 32
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              256,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 256,
+            "workers": 56,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 32
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0",
+        "parallel"
+      ]
+    },
+    "rmsnorm_affine_512_8192": {
+      "coordinate": [
+        "rmsnorm_affine",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30132,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "layernorm_512_8192": {
+      "coordinate": [
+        "layernorm",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30133,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 256,
+            "workers": 56,
+            "rows": 2,
+            "cols": 2048,
+            "ntiles": 4
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 256,
+            "workers": 56,
+            "rows": 2,
+            "cols": 2048,
+            "ntiles": 4
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              56
+            ]
+          },
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 2048,
+            "ntiles": 4
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0",
+        "parallel"
+      ]
+    },
+    "residual_layernorm_512_8192": {
+      "coordinate": [
+        "residual_layernorm",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30134,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "groupnorm_512_8192": {
+      "coordinate": [
+        "groupnorm",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30135,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "rope_512_8192": {
+      "coordinate": [
+        "rope",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30136,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "sum_reduce_512_8192": {
+      "coordinate": [
+        "sum_reduce",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30137,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "embedding_512_8192": {
+      "coordinate": [
+        "embedding",
+        512,
+        8192
+      ],
+      "device": "1",
+      "seed": 30138,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 512,
+            "workers": 56,
+            "rows": 1,
+            "cols": 8192,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "silu_1_768": {
+      "coordinate": [
+        "silu",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30139,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "TASKS": 3,
+            "grid": [
+              3,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 3,
+            "workers": 3,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0",
+        "structure"
+      ]
+    },
+    "gelu_tanh_1_768": {
+      "coordinate": [
+        "gelu_tanh",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30140,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "grid": [
+              3
+            ]
+          },
+          "layout": {
+            "tasks": 3,
+            "workers": 3,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "structure",
+        "fixed"
+      ]
+    },
+    "swiglu_1_768": {
+      "coordinate": [
+        "swiglu",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30141,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "structure"
+      ]
+    },
+    "sigmoid_1_768": {
+      "coordinate": [
+        "sigmoid",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30142,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              6,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "relu_1_768": {
+      "coordinate": [
+        "relu",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30143,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              6,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "softmax_1_768": {
+      "coordinate": [
+        "softmax",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30144,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "pre": {
+          "plan": "reduce-pre",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "pre",
+        "p0"
+      ]
+    },
+    "log_softmax_1_768": {
+      "coordinate": [
+        "log_softmax",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30145,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 3
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 3
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 3
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "rmsnorm_affine_1_768": {
+      "coordinate": [
+        "rmsnorm_affine",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30146,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "layernorm_1_768": {
+      "coordinate": [
+        "layernorm",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30147,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "residual_layernorm_1_768": {
+      "coordinate": [
+        "residual_layernorm",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30148,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "groupnorm_1_768": {
+      "coordinate": [
+        "groupnorm",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30149,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "rope_1_768": {
+      "coordinate": [
+        "rope",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30150,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "sum_reduce_1_768": {
+      "coordinate": [
+        "sum_reduce",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30151,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "TILE_N": 768
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "embedding_1_768": {
+      "coordinate": [
+        "embedding",
+        1,
+        768
+      ],
+      "device": "1",
+      "seed": 30152,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "silu_1_896": {
+      "coordinate": [
+        "silu",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30153,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "TASKS": 4,
+            "grid": [
+              4,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0",
+        "structure"
+      ]
+    },
+    "gelu_tanh_1_896": {
+      "coordinate": [
+        "gelu_tanh",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30154,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "structure",
+        "fixed"
+      ]
+    },
+    "swiglu_1_896": {
+      "coordinate": [
+        "swiglu",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30155,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "structure",
+        "fixed"
+      ]
+    },
+    "sigmoid_1_896": {
+      "coordinate": [
+        "sigmoid",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30156,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              7,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "relu_1_896": {
+      "coordinate": [
+        "relu",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30157,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              7,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "softmax_1_896": {
+      "coordinate": [
+        "softmax",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30158,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "pre": {
+          "plan": "reduce-pre",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "pre",
+        "p0",
+        "fixed"
+      ]
+    },
+    "log_softmax_1_896": {
+      "coordinate": [
+        "log_softmax",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30159,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 4
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 4
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 4
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "rmsnorm_affine_1_896": {
+      "coordinate": [
+        "rmsnorm_affine",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30160,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "layernorm_1_896": {
+      "coordinate": [
+        "layernorm",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30161,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "residual_layernorm_1_896": {
+      "coordinate": [
+        "residual_layernorm",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30162,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "groupnorm_1_896": {
+      "coordinate": [
+        "groupnorm",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30163,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "rope_1_896": {
+      "coordinate": [
+        "rope",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30164,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "sum_reduce_1_896": {
+      "coordinate": [
+        "sum_reduce",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30165,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "TILE_N": 896
+          },
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "embedding_1_896": {
+      "coordinate": [
+        "embedding",
+        1,
+        896
+      ],
+      "device": "1",
+      "seed": 30166,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "silu_4_768": {
+      "coordinate": [
+        "silu",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30167,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "TASKS": 12,
+            "grid": [
+              12,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 12,
+            "workers": 12,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "structure",
+        "p0"
+      ]
+    },
+    "gelu_tanh_4_768": {
+      "coordinate": [
+        "gelu_tanh",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30168,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "grid": [
+              12
+            ]
+          },
+          "layout": {
+            "tasks": 12,
+            "workers": 12,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "structure",
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "swiglu_4_768": {
+      "coordinate": [
+        "swiglu",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30169,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "structure",
+        "fixed"
+      ]
+    },
+    "sigmoid_4_768": {
+      "coordinate": [
+        "sigmoid",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30170,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              24,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 24,
+            "workers": 24,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "relu_4_768": {
+      "coordinate": [
+        "relu",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30171,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 6,
+            "workers": 6,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              24,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 24,
+            "workers": 24,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "softmax_4_768": {
+      "coordinate": [
+        "softmax",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30172,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "pre": {
+          "plan": "reduce-pre",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "pre",
+        "p0"
+      ]
+    },
+    "log_softmax_4_768": {
+      "coordinate": [
+        "log_softmax",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30173,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 3
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 3
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              2,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 3
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "rmsnorm_affine_4_768": {
+      "coordinate": [
+        "rmsnorm_affine",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30174,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "layernorm_4_768": {
+      "coordinate": [
+        "layernorm",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30175,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 4,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 4,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "residual_layernorm_4_768": {
+      "coordinate": [
+        "residual_layernorm",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30176,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "p0",
+        "fixed"
+      ]
+    },
+    "groupnorm_4_768": {
+      "coordinate": [
+        "groupnorm",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30177,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "rope_4_768": {
+      "coordinate": [
+        "rope",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30178,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "sum_reduce_4_768": {
+      "coordinate": [
+        "sum_reduce",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30179,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "TILE_N": 768
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "embedding_4_768": {
+      "coordinate": [
+        "embedding",
+        4,
+        768
+      ],
+      "device": "1",
+      "seed": 30180,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 768,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "p0"
+      ]
+    },
+    "silu_4_896": {
+      "coordinate": [
+        "silu",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30181,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 56,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "TASKS": 14,
+            "grid": [
+              14,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 14,
+            "workers": 14,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "structure",
+        "parallel",
+        "p0"
+      ]
+    },
+    "gelu_tanh_4_896": {
+      "coordinate": [
+        "gelu_tanh",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30182,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 1,
+            "cols": 4096,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE": 256,
+            "grid": [
+              14
+            ]
+          },
+          "layout": {
+            "tasks": 14,
+            "workers": 14,
+            "rows": 1,
+            "cols": 256,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0",
+        "structure"
+      ]
+    },
+    "swiglu_4_896": {
+      "coordinate": [
+        "swiglu",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30183,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "structure": {
+          "plan": "chain",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 1,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "chain",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "structure",
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "sigmoid_4_896": {
+      "coordinate": [
+        "sigmoid",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30184,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              28,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 28,
+            "workers": 28,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed",
+        "parallel"
+      ]
+    },
+    "relu_4_896": {
+      "coordinate": [
+        "relu",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30185,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 7,
+            "workers": 7,
+            "rows": 1,
+            "cols": 512,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "tile_size": 128,
+            "grid": [
+              28,
+              1,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 28,
+            "workers": 28,
+            "rows": 1,
+            "cols": 128,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "softmax_4_896": {
+      "coordinate": [
+        "softmax",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30186,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "pre": {
+          "plan": "reduce-pre",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 56,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "pre",
+        "fixed",
+        "p0"
+      ]
+    },
+    "log_softmax_4_896": {
+      "coordinate": [
+        "log_softmax",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30187,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 4
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 256,
+            "ntiles": 4
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_M": 2,
+            "grid": [
+              2,
+              1
+            ]
+          },
+          "layout": {
+            "tasks": 2,
+            "workers": 2,
+            "rows": 2,
+            "cols": 256,
+            "ntiles": 4
+          }
+        }
+      },
+      "compile_order": [
+        "fixed",
+        "parallel",
+        "p0"
+      ]
+    },
+    "rmsnorm_affine_4_896": {
+      "coordinate": [
+        "rmsnorm_affine",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30188,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 10,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "layernorm_4_896": {
+      "coordinate": [
+        "layernorm",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30189,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 4,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 4,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "parallel",
+        "fixed"
+      ]
+    },
+    "residual_layernorm_4_896": {
+      "coordinate": [
+        "residual_layernorm",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30190,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 1,
+            "workers": 1,
+            "rows": 8,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "BLOCK_SIZE_M": 1,
+            "grid": [
+              4
+            ]
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "groupnorm_4_896": {
+      "coordinate": [
+        "groupnorm",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30191,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "rope_4_896": {
+      "coordinate": [
+        "rope",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30192,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    },
+    "sum_reduce_4_896": {
+      "coordinate": [
+        "sum_reduce",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30193,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 1024,
+            "ntiles": 1
+          }
+        },
+        "parallel": {
+          "plan": "staged",
+          "override": {
+            "TILE_N": 896
+          },
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "parallel",
+        "fixed",
+        "p0"
+      ]
+    },
+    "embedding_4_896": {
+      "coordinate": [
+        "embedding",
+        4,
+        896
+      ],
+      "device": "1",
+      "seed": 30194,
+      "specs": {
+        "p0": {
+          "plan": "p0",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        },
+        "fixed": {
+          "plan": "staged",
+          "override": {},
+          "layout": {
+            "tasks": 4,
+            "workers": 4,
+            "rows": 1,
+            "cols": 896,
+            "ntiles": 1
+          }
+        }
+      },
+      "compile_order": [
+        "p0",
+        "fixed"
+      ]
+    }
+  }
+}

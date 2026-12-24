@@ -1,0 +1,3442 @@
+{
+  "embedding_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 0,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 0,
+          "critical_path_sfu": 0,
+          "loop_iterations": 384,
+          "peak_live_vector_bytes": 0,
+          "peak_ub_bytes": 8192,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 920,
+          "tail_fraction": 0,
+          "ub_read_bytes": 524288,
+          "ub_write_bytes": 524288,
+          "v2s_count": 0,
+          "vf_calls": 0
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 0,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 0,
+          "critical_path_sfu": 0,
+          "loop_iterations": 384,
+          "peak_live_vector_bytes": 0,
+          "peak_ub_bytes": 8192,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 920,
+          "tail_fraction": 0,
+          "ub_read_bytes": 524288,
+          "ub_write_bytes": 524288,
+          "v2s_count": 0,
+          "vf_calls": 0
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.6588073499274976,
+        1.6586675932913115,
+        1.6587704745205967,
+        1.6586895566998106,
+        1.6586302537184494,
+        1.6588604266826923,
+        1.6589266263521634,
+        1.6587144118088943,
+        1.6590550740559895,
+        1.6583477313701922
+      ],
+      "p0": [
+        1.665279564490685,
+        1.6649664071890025,
+        1.6652559222597065,
+        1.6650421836159446,
+        1.6650552460641572,
+        1.6650982196514423,
+        1.6650833361076587,
+        1.6653109036959135,
+        1.6647504170735676,
+        1.66484682487719
+      ]
+    }
+  ],
+  "embedding_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 4,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 1,
+          "critical_path_sfu": 0,
+          "loop_iterations": 44,
+          "peak_live_vector_bytes": 576,
+          "peak_ub_bytes": 4096,
+          "program_count": 4,
+          "reduce_count": 0,
+          "sync_count": 48,
+          "tail_fraction": 0,
+          "ub_read_bytes": 7168,
+          "ub_write_bytes": 15360,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 4,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 1,
+          "critical_path_sfu": 0,
+          "loop_iterations": 44,
+          "peak_live_vector_bytes": 576,
+          "peak_ub_bytes": 4096,
+          "program_count": 4,
+          "reduce_count": 0,
+          "sync_count": 48,
+          "tail_fraction": 0,
+          "ub_read_bytes": 7168,
+          "ub_write_bytes": 15360,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        0.7415888015538046,
+        0.7417663781821322,
+        0.7418004628774282,
+        0.7415516827557538,
+        0.7415408179873512,
+        0.7417858123779297,
+        0.7414322937426924,
+        0.7416431141548416,
+        0.7416253122342688,
+        0.7417447875146153
+      ],
+      "p0": [
+        0.7497980680397088,
+        0.7500171131557889,
+        0.7498018462082435,
+        0.7497605101702964,
+        0.749750176791487,
+        0.749737465218322,
+        0.7498058976798222,
+        0.7497662583442584,
+        0.7497998467807112,
+        0.7498027933054957
+      ]
+    }
+  ],
+  "gelu_tanh_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 40960,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 8,
+          "critical_path_sfu": 2,
+          "loop_iterations": 6392,
+          "peak_live_vector_bytes": 5440,
+          "peak_ub_bytes": 65536,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 3145728,
+          "ub_write_bytes": 3145728,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 40960,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 8,
+          "critical_path_sfu": 2,
+          "loop_iterations": 39160,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 180224,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 12582912,
+          "ub_write_bytes": 10485760,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 40960,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 8,
+          "critical_path_sfu": 2,
+          "loop_iterations": 2488,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 16384,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1656,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 128
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 40960,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 8,
+          "critical_path_sfu": 2,
+          "loop_iterations": 2296,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 32768,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        6.904824733734131,
+        6.907180309295654,
+        6.904688358306885,
+        6.906736373901367,
+        6.90896463394165,
+        6.90436315536499,
+        6.903975963592529,
+        6.904321670532227,
+        6.907449245452881,
+        6.905115604400635
+      ],
+      "matched": [
+        14.908291816711426,
+        14.908498764038086,
+        14.907830238342285,
+        14.90805435180664,
+        14.908324241638184,
+        14.917733192443848,
+        14.907618522644043,
+        14.90807819366455,
+        14.907858848571777,
+        14.907730102539062
+      ],
+      "p0": [
+        19.403624216715496,
+        19.399729410807293,
+        19.402027130126953,
+        19.401107788085938,
+        19.40174102783203,
+        19.405611673990887,
+        19.40051778157552,
+        19.398621877034504,
+        19.39944076538086,
+        19.401691436767578
+      ],
+      "parallel": [
+        1.8420754750569661,
+        1.8419563030374462,
+        1.8419626170191272,
+        1.84207394917806,
+        1.841866574044955,
+        1.8420415417901401,
+        1.841995620727539,
+        1.8420152028401693,
+        1.841932135113215,
+        1.8421830802128232
+      ],
+      "structure": [
+        1.927939813787287,
+        1.9271925541392543,
+        1.9274130034864994,
+        1.9276519239994518,
+        1.9283286646792763,
+        1.9280451724403782,
+        1.9280188424246651,
+        1.927498131467585,
+        1.9272802252518504,
+        1.9273458112750137
+      ]
+    }
+  ],
+  "gelu_tanh_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 641,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 9,
+          "critical_path_sfu": 2,
+          "loop_iterations": 132,
+          "peak_live_vector_bytes": 5440,
+          "peak_ub_bytes": 65536,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 20,
+          "tail_fraction": 0,
+          "ub_read_bytes": 48128,
+          "ub_write_bytes": 56320,
+          "v2s_count": 0,
+          "vf_calls": 2
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 641,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 9,
+          "critical_path_sfu": 2,
+          "loop_iterations": 644,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 180224,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 20,
+          "tail_fraction": 0,
+          "ub_read_bytes": 195584,
+          "ub_write_bytes": 171008,
+          "v2s_count": 0,
+          "vf_calls": 2
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 112,
+          "compute_ops": 560,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 8,
+          "critical_path_sfu": 2,
+          "loop_iterations": 84,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 2048,
+          "program_count": 14,
+          "reduce_count": 0,
+          "sync_count": 252,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 14
+        },
+        "layout": {
+          "cols": 256,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 14,
+          "workers": 14
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 641,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 9,
+          "critical_path_sfu": 2,
+          "loop_iterations": 68,
+          "peak_live_vector_bytes": 7648,
+          "peak_ub_bytes": 32768,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 20,
+          "tail_fraction": 0,
+          "ub_read_bytes": 15360,
+          "ub_write_bytes": 23552,
+          "v2s_count": 0,
+          "vf_calls": 2
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 1
+        }
+      }
+    },
+    {
+      "fixed": [
+        3.482562303543091,
+        3.482837200164795,
+        3.4826743602752686,
+        3.4826507568359375,
+        3.4828274250030518,
+        3.4827160835266113,
+        3.4827592372894287,
+        3.482881546020508,
+        3.4828402996063232,
+        3.4828100204467773
+      ],
+      "matched": [
+        1.328548896603468,
+        1.328764194395484,
+        1.328720930146008,
+        1.3286480271672627,
+        1.3287413062118902,
+        1.3286662274096386,
+        1.328772568121189,
+        1.3285259153784774,
+        1.3288529558879574,
+        1.3287356306866902
+      ],
+      "p0": [
+        9.733912785847982,
+        9.734553019205729,
+        9.733889897664389,
+        9.734655380249023,
+        9.734476089477539,
+        9.734418869018555,
+        9.734030405680338,
+        9.735204696655273,
+        9.734710057576498,
+        9.734605153401693
+      ],
+      "parallel": [
+        0.8396657113810532,
+        0.8396960918719952,
+        0.8397559828430642,
+        0.8395542989250357,
+        0.8396347165107727,
+        0.839620400931089,
+        0.8395972215492307,
+        0.8397545850913943,
+        0.8396276808877028,
+        0.8396082870832836
+      ],
+      "structure": [
+        0.9909167590442004,
+        0.9913976126854572,
+        0.9914009024243836,
+        0.9914716791223597,
+        0.9914289994673295,
+        0.9914508084638403,
+        0.9913863429316768,
+        0.9914100017022649,
+        0.9914141760932075,
+        0.99143037008583
+      ]
+    }
+  ],
+  "groupnorm_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 18432,
+          "compute_ops": 65024,
+          "core_loop_iterations": 72,
+          "critical_path_alu": 35,
+          "critical_path_sfu": 2,
+          "loop_iterations": 30464,
+          "peak_live_vector_bytes": 3872,
+          "peak_ub_bytes": 7618,
+          "program_count": 56,
+          "reduce_count": 8192,
+          "sync_count": 41096,
+          "tail_fraction": 0,
+          "ub_read_bytes": 6346752,
+          "ub_write_bytes": 6342368,
+          "v2s_count": 0,
+          "vf_calls": 10368
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 18432,
+          "compute_ops": 66304,
+          "core_loop_iterations": 72,
+          "critical_path_alu": 37,
+          "critical_path_sfu": 2,
+          "loop_iterations": 50944,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 11682,
+          "program_count": 56,
+          "reduce_count": 8192,
+          "sync_count": 41096,
+          "tail_fraction": 0,
+          "ub_read_bytes": 11585536,
+          "ub_write_bytes": 11581152,
+          "v2s_count": 0,
+          "vf_calls": 10368
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        19.33745574951172,
+        19.339261372884113,
+        19.340443929036457,
+        19.33993148803711,
+        19.33996836344401,
+        19.339041392008465,
+        19.335811614990234,
+        19.338682810465496,
+        19.339378356933594,
+        19.33899180094401
+      ],
+      "p0": [
+        21.379908243815105,
+        21.372225443522137,
+        21.3723882039388,
+        21.373514811197918,
+        21.372324625651043,
+        21.37157694498698,
+        21.370697021484375,
+        21.372891743977863,
+        21.37255096435547,
+        21.37292734781901
+      ]
+    }
+  ],
+  "groupnorm_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 320,
+          "compute_ops": 1232,
+          "core_loop_iterations": 24,
+          "critical_path_alu": 31,
+          "critical_path_sfu": 2,
+          "loop_iterations": 696,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 4034,
+          "program_count": 4,
+          "reduce_count": 128,
+          "sync_count": 1528,
+          "tail_fraction": 0,
+          "ub_read_bytes": 99008,
+          "ub_write_bytes": 121408,
+          "v2s_count": 0,
+          "vf_calls": 420
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 320,
+          "compute_ops": 1272,
+          "core_loop_iterations": 24,
+          "critical_path_alu": 33,
+          "critical_path_sfu": 2,
+          "loop_iterations": 1016,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 6050,
+          "program_count": 4,
+          "reduce_count": 128,
+          "sync_count": 1528,
+          "tail_fraction": 0,
+          "ub_read_bytes": 180800,
+          "ub_write_bytes": 203200,
+          "v2s_count": 0,
+          "vf_calls": 420
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        7.8036646525065105,
+        7.80422617594401,
+        7.803987630208334,
+        7.804292805989584,
+        7.804484049479167,
+        7.803901163736979,
+        7.804311116536458,
+        7.804633076985677,
+        7.803983561197916,
+        7.80396474202474
+      ],
+      "p0": [
+        8.14239992414202,
+        8.141092572893415,
+        8.142353057861328,
+        8.142759595598493,
+        8.142287118094307,
+        8.14262935093471,
+        8.142245156424385,
+        8.141771589006696,
+        8.141863686697823,
+        8.1421754019601
+      ]
+    }
+  ],
+  "layernorm_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 10240,
+          "compute_ops": 40096,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 44,
+          "critical_path_sfu": 4,
+          "loop_iterations": 16064,
+          "peak_live_vector_bytes": 9152,
+          "peak_ub_bytes": 164032,
+          "program_count": 32,
+          "reduce_count": 256,
+          "sync_count": 1216,
+          "tail_fraction": 0,
+          "ub_read_bytes": 7604224,
+          "ub_write_bytes": 4981760,
+          "v2s_count": 0,
+          "vf_calls": 160
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 32,
+          "workers": 32
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 10240,
+          "compute_ops": 39168,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 42,
+          "critical_path_sfu": 4,
+          "loop_iterations": 49856,
+          "peak_live_vector_bytes": 7296,
+          "peak_ub_bytes": 245904,
+          "program_count": 32,
+          "reduce_count": 256,
+          "sync_count": 1600,
+          "tail_fraction": 0,
+          "ub_read_bytes": 16009216,
+          "ub_write_bytes": 12338176,
+          "v2s_count": 0,
+          "vf_calls": 384
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 32,
+          "workers": 32
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 16384,
+          "compute_ops": 46080,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 44,
+          "critical_path_sfu": 4,
+          "loop_iterations": 15032,
+          "peak_live_vector_bytes": 6560,
+          "peak_ub_bytes": 57504,
+          "program_count": 56,
+          "reduce_count": 256,
+          "sync_count": 3752,
+          "tail_fraction": 0,
+          "ub_read_bytes": 7343104,
+          "ub_write_bytes": 6292704,
+          "v2s_count": 0,
+          "vf_calls": 512
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        3.435549020767212,
+        3.4364187717437744,
+        3.435164451599121,
+        3.435594081878662,
+        3.4351205825805664,
+        3.4365453720092773,
+        3.435742139816284,
+        3.435375213623047,
+        3.435105085372925,
+        3.436284065246582
+      ],
+      "matched": [
+        7.687622578938802,
+        7.687549845377604,
+        7.686591084798177,
+        7.687604777018229,
+        7.686334228515625,
+        7.6887364705403645,
+        7.686836751302083,
+        7.68887939453125,
+        7.687351989746094,
+        7.690328979492188
+      ],
+      "p0": [
+        4.403444213867187,
+        4.4032199096679685,
+        4.4034185791015625,
+        4.403194580078125,
+        4.4034716796875,
+        4.403622131347657,
+        4.4042425537109375,
+        4.403836669921875,
+        4.404633178710937,
+        4.402936401367188
+      ],
+      "parallel": [
+        6.09775784141139,
+        6.09383834035773,
+        6.100958082411024,
+        6.095462999845806,
+        6.100324931897615,
+        6.0986175537109375,
+        6.096851549650493,
+        6.098827964381168,
+        6.095514397872122,
+        6.097238239489104
+      ]
+    }
+  ],
+  "layernorm_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 160,
+          "compute_ops": 649,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 28,
+          "critical_path_sfu": 4,
+          "loop_iterations": 384,
+          "peak_live_vector_bytes": 10880,
+          "peak_ub_bytes": 82112,
+          "program_count": 1,
+          "reduce_count": 8,
+          "sync_count": 44,
+          "tail_fraction": 0,
+          "ub_read_bytes": 132160,
+          "ub_write_bytes": 102944,
+          "v2s_count": 0,
+          "vf_calls": 10
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 160,
+          "compute_ops": 620,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 26,
+          "critical_path_sfu": 4,
+          "loop_iterations": 928,
+          "peak_live_vector_bytes": 7296,
+          "peak_ub_bytes": 164032,
+          "program_count": 1,
+          "reduce_count": 8,
+          "sync_count": 50,
+          "tail_fraction": 0,
+          "ub_read_bytes": 263744,
+          "ub_write_bytes": 234528,
+          "v2s_count": 0,
+          "vf_calls": 17
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 256,
+          "compute_ops": 752,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 28,
+          "critical_path_sfu": 4,
+          "loop_iterations": 412,
+          "peak_live_vector_bytes": 6560,
+          "peak_ub_bytes": 28832,
+          "program_count": 4,
+          "reduce_count": 8,
+          "sync_count": 184,
+          "tail_fraction": 0,
+          "ub_read_bytes": 128096,
+          "ub_write_bytes": 134192,
+          "v2s_count": 0,
+          "vf_calls": 36
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        2.1583434460209867,
+        2.1582123999502145,
+        2.1581953460094976,
+        2.158192653282016,
+        2.158326541676241,
+        2.158184724695542,
+        2.1582683488434435,
+        2.1587236022949217,
+        2.1584406834022674,
+        2.158252342074525
+      ],
+      "matched": [
+        2.018138399991122,
+        2.018113847212358,
+        2.0190737688982927,
+        2.0185928344726562,
+        2.018531660600142,
+        2.018279335715554,
+        2.0185791015625,
+        2.01866455078125,
+        2.018546641956676,
+        2.018497120250355
+      ],
+      "p0": [
+        2.802981450007512,
+        2.8030616564628406,
+        2.803034782409668,
+        2.803099803435497,
+        2.8030634170923476,
+        2.802987480163574,
+        2.803476773775541,
+        2.803056178948818,
+        2.802907503568209,
+        2.8029082860702124
+      ],
+      "parallel": [
+        1.4564525349934896,
+        1.4562430130807977,
+        1.4564123411436338,
+        1.456219991048177,
+        1.4563060506184895,
+        1.4564752076801502,
+        1.4563604736328124,
+        1.4565798950195312,
+        1.4563289388020833,
+        1.4560133870442709
+      ]
+    }
+  ],
+  "relu_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 4608,
+          "core_loop_iterations": 10,
+          "critical_path_alu": 3,
+          "critical_path_sfu": 0,
+          "loop_iterations": 3584,
+          "peak_live_vector_bytes": 1664,
+          "peak_ub_bytes": 4096,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 5112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 512
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 512,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 6656,
+          "core_loop_iterations": 10,
+          "critical_path_alu": 14,
+          "critical_path_sfu": 0,
+          "loop_iterations": 5632,
+          "peak_live_vector_bytes": 2080,
+          "peak_ub_bytes": 4160,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 5112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 2097152,
+          "ub_write_bytes": 1081344,
+          "v2s_count": 0,
+          "vf_calls": 512
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 512,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 4160,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 3,
+          "critical_path_sfu": 0,
+          "loop_iterations": 2240,
+          "peak_live_vector_bytes": 1664,
+          "peak_ub_bytes": 32768,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        2.071563288850604,
+        2.0717674111420252,
+        2.0719864185039816,
+        2.07165512948666,
+        2.071791594883181,
+        2.071606474102668,
+        2.07151305000737,
+        2.071539393011129,
+        2.0721596771816038,
+        2.0722496464567364
+      ],
+      "matched": [
+        2.786946027706831,
+        2.787227439880371,
+        2.7873769760131837,
+        2.787662995167268,
+        2.787771762945713,
+        2.787800979614258,
+        2.787364959716797,
+        2.786927443284255,
+        2.7878963470458986,
+        2.787139501327123
+      ],
+      "p0": [
+        2.436580573187934,
+        2.436949990012429,
+        2.436628723144531,
+        2.4363211737738717,
+        2.4368072509765626,
+        2.436396959092882,
+        2.4367811414930554,
+        2.436549546983507,
+        2.436475060202859,
+        2.4367571744051846
+      ],
+      "parallel": [
+        1.430797119140625,
+        1.4306806799483627,
+        1.4307766723632813,
+        1.4307109729663745,
+        1.4306585982039168,
+        1.4306160072227576,
+        1.4304482014973958,
+        1.4308421160723712,
+        1.430681128250925,
+        1.4307937622070312
+      ]
+    }
+  ],
+  "relu_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 63,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 3,
+          "critical_path_sfu": 0,
+          "loop_iterations": 49,
+          "peak_live_vector_bytes": 1664,
+          "peak_ub_bytes": 4096,
+          "program_count": 7,
+          "reduce_count": 0,
+          "sync_count": 126,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 7
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 7,
+          "workers": 7
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 91,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 0,
+          "loop_iterations": 77,
+          "peak_live_vector_bytes": 2080,
+          "peak_ub_bytes": 4160,
+          "program_count": 7,
+          "reduce_count": 0,
+          "sync_count": 126,
+          "tail_fraction": 0,
+          "ub_read_bytes": 28672,
+          "ub_write_bytes": 14784,
+          "v2s_count": 0,
+          "vf_calls": 7
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 7,
+          "workers": 7
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 0,
+          "compute_ops": 84,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 3,
+          "critical_path_sfu": 0,
+          "loop_iterations": 84,
+          "peak_live_vector_bytes": 800,
+          "peak_ub_bytes": 1024,
+          "program_count": 28,
+          "reduce_count": 0,
+          "sync_count": 504,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 28
+        },
+        "layout": {
+          "cols": 128,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 28,
+          "workers": 28
+        }
+      }
+    },
+    {
+      "fixed": [
+        0.7130890923577387,
+        0.7135429645406789,
+        0.7132058339576198,
+        0.7135359274374472,
+        0.7133807227725074,
+        0.7133323867599686,
+        0.7132822153519611,
+        0.7131596127071896,
+        0.7134028993803879,
+        0.7130497224869267
+      ],
+      "matched": [
+        0.9367607379781788,
+        0.9363744635331003,
+        0.9363094163977581,
+        0.9364818104526453,
+        0.9363947595868792,
+        0.9362526935079823,
+        0.9362928307574728,
+        0.9363599694293478,
+        0.9363974867195919,
+        0.9363428751627604
+      ],
+      "p0": [
+        0.8004401878074363,
+        0.7998262745465419,
+        0.7999798655509949,
+        0.8003770668088025,
+        0.8007004581280609,
+        0.8003328496759589,
+        0.7996138396086516,
+        0.799630416067023,
+        0.8000310953112616,
+        0.8014846102881977
+      ],
+      "parallel": [
+        0.9452781677246094,
+        0.9450957711818999,
+        0.9452663220857319,
+        0.9452655859160841,
+        0.9452841909308183,
+        0.945202676873458,
+        0.9450966684441817,
+        0.9451222255312163,
+        0.9452253922172215,
+        0.9452232896235951
+      ]
+    }
+  ],
+  "residual_layernorm_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 14336,
+          "compute_ops": 45888,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 29,
+          "critical_path_sfu": 3,
+          "loop_iterations": 20864,
+          "peak_live_vector_bytes": 9504,
+          "peak_ub_bytes": 246000,
+          "program_count": 32,
+          "reduce_count": 256,
+          "sync_count": 1472,
+          "tail_fraction": 0.00048089253654783276,
+          "ub_read_bytes": 9735168,
+          "ub_write_bytes": 6580224,
+          "v2s_count": 0,
+          "vf_calls": 320
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 32,
+          "workers": 32
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 14336,
+          "compute_ops": 45440,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 28,
+          "critical_path_sfu": 3,
+          "loop_iterations": 54656,
+          "peak_live_vector_bytes": 10880,
+          "peak_ub_bytes": 246032,
+          "program_count": 32,
+          "reduce_count": 256,
+          "sync_count": 1824,
+          "tail_fraction": 0.0003165625527604255,
+          "ub_read_bytes": 18155520,
+          "ub_write_bytes": 14985216,
+          "v2s_count": 0,
+          "vf_calls": 512
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 4,
+          "tasks": 32,
+          "workers": 32
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 20480,
+          "compute_ops": 52864,
+          "core_loop_iterations": 6,
+          "critical_path_alu": 29,
+          "critical_path_sfu": 3,
+          "loop_iterations": 18488,
+          "peak_live_vector_bytes": 7136,
+          "peak_ub_bytes": 74080,
+          "program_count": 56,
+          "reduce_count": 256,
+          "sync_count": 4776,
+          "tail_fraction": 0.0018696581196581197,
+          "ub_read_bytes": 8459264,
+          "ub_write_bytes": 6819488,
+          "v2s_count": 0,
+          "vf_calls": 1152
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        4.703577359517415,
+        4.701367378234863,
+        4.702180544535319,
+        4.701551119486491,
+        4.701740582784017,
+        4.701850255330403,
+        4.702085812886556,
+        4.701508522033691,
+        4.70177427927653,
+        4.701511065165202
+      ],
+      "matched": [
+        8.082396915980748,
+        8.084710257393974,
+        8.084933689662389,
+        8.08637945992606,
+        8.09229224068778,
+        8.09406988961356,
+        8.086921691894531,
+        8.0864622933524,
+        8.08909443446568,
+        8.083902086530413
+      ],
+      "p0": [
+        5.912276017038446,
+        5.912365963584499,
+        5.911680522717927,
+        5.911558853952508,
+        5.909996434261925,
+        5.912123429147821,
+        5.912243893271999,
+        5.911572908100329,
+        5.911284998843544,
+        5.911815844084087
+      ],
+      "parallel": [
+        6.397088368733724,
+        6.39423582288954,
+        6.400078667534722,
+        6.393783993191189,
+        6.398205227322048,
+        6.39759996202257,
+        6.39983410305447,
+        6.394834730360243,
+        6.398406982421875,
+        6.395885467529297
+      ]
+    }
+  ],
+  "residual_layernorm_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 364,
+          "compute_ops": 1249,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 21,
+          "critical_path_sfu": 4,
+          "loop_iterations": 770,
+          "peak_live_vector_bytes": 9504,
+          "peak_ub_bytes": 215328,
+          "program_count": 1,
+          "reduce_count": 16,
+          "sync_count": 52,
+          "tail_fraction": 0,
+          "ub_read_bytes": 248032,
+          "ub_write_bytes": 190848,
+          "v2s_count": 0,
+          "vf_calls": 11
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 8,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 364,
+          "compute_ops": 1219,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 19,
+          "critical_path_sfu": 3,
+          "loop_iterations": 1730,
+          "peak_live_vector_bytes": 10880,
+          "peak_ub_bytes": 240288,
+          "program_count": 1,
+          "reduce_count": 16,
+          "sync_count": 60,
+          "tail_fraction": 0,
+          "ub_read_bytes": 478368,
+          "ub_write_bytes": 420736,
+          "v2s_count": 0,
+          "vf_calls": 17
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 8,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 280,
+          "compute_ops": 752,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 20,
+          "critical_path_sfu": 3,
+          "loop_iterations": 292,
+          "peak_live_vector_bytes": 7136,
+          "peak_ub_bytes": 32608,
+          "program_count": 4,
+          "reduce_count": 8,
+          "sync_count": 192,
+          "tail_fraction": 0.004127358490566038,
+          "ub_read_bytes": 116896,
+          "ub_write_bytes": 93328,
+          "v2s_count": 0,
+          "vf_calls": 36
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        3.6230904363816783,
+        3.62384516398112,
+        3.622957291141633,
+        3.623047367219002,
+        3.6229334185200353,
+        3.6227948588709675,
+        3.6229646744266635,
+        3.6226378410093245,
+        3.622831775296119,
+        3.6229435090095765
+      ],
+      "matched": [
+        1.7329608977787079,
+        1.732601523399353,
+        1.732769799610925,
+        1.7331556289915055,
+        1.7329564094543457,
+        1.7328910222129217,
+        1.7329143285751343,
+        1.732817150297619,
+        1.7326151529947917,
+        1.7325771271236359
+      ],
+      "p0": [
+        4.430653076171875,
+        4.430550231933593,
+        4.430637817382813,
+        4.430607299804688,
+        4.430574951171875,
+        4.430707397460938,
+        4.430607604980469,
+        4.430545654296875,
+        4.430603637695312,
+        4.43064208984375
+      ],
+      "parallel": [
+        1.5885782656462297,
+        1.588261037633039,
+        1.5884764054242302,
+        1.5883633157481318,
+        1.5884884820468184,
+        1.5883142222528872,
+        1.5886083409406138,
+        1.5886398536571558,
+        1.5885311624278193,
+        1.5883574554885642
+      ]
+    }
+  ],
+  "rmsnorm_affine_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 12800,
+          "compute_ops": 30064,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 25,
+          "critical_path_sfu": 3,
+          "loop_iterations": 4688,
+          "peak_live_vector_bytes": 11232,
+          "peak_ub_bytes": 213152,
+          "program_count": 16,
+          "reduce_count": 128,
+          "sync_count": 496,
+          "tail_fraction": 0,
+          "ub_read_bytes": 2693120,
+          "ub_write_bytes": 1778688,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 8,
+          "tasks": 16,
+          "workers": 16
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 12800,
+          "compute_ops": 29824,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 24,
+          "critical_path_sfu": 3,
+          "loop_iterations": 32720,
+          "peak_live_vector_bytes": 7040,
+          "peak_ub_bytes": 241728,
+          "program_count": 16,
+          "reduce_count": 128,
+          "sync_count": 432,
+          "tail_fraction": 0,
+          "ub_read_bytes": 10171904,
+          "ub_write_bytes": 9253888,
+          "v2s_count": 0,
+          "vf_calls": 128
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 8,
+          "tasks": 16,
+          "workers": 16
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 16384,
+          "compute_ops": 37760,
+          "core_loop_iterations": 6,
+          "critical_path_alu": 25,
+          "critical_path_sfu": 3,
+          "loop_iterations": 5048,
+          "peak_live_vector_bytes": 6368,
+          "peak_ub_bytes": 32960,
+          "program_count": 56,
+          "reduce_count": 128,
+          "sync_count": 3656,
+          "tail_fraction": 0,
+          "ub_read_bytes": 2100224,
+          "ub_write_bytes": 2099136,
+          "v2s_count": 0,
+          "vf_calls": 384
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        4.424487609863281,
+        4.42379150390625,
+        4.423579711914062,
+        4.423005981445312,
+        4.423177185058594,
+        4.423481750488281,
+        4.423267517089844,
+        4.424135131835937,
+        4.42380615234375,
+        4.4235708618164065
+      ],
+      "matched": [
+        7.537981669108073,
+        7.537213643391927,
+        7.539905293782552,
+        7.537649536132813,
+        7.539356994628906,
+        7.536806742350261,
+        7.535311889648438,
+        7.538113911946614,
+        7.537627665201823,
+        7.537587483723958
+      ],
+      "p0": [
+        7.7978684561593195,
+        7.798473103841146,
+        7.796702067057292,
+        7.797385079520089,
+        7.79746348063151,
+        7.798651123046875,
+        7.797588094075521,
+        7.798637390136719,
+        7.798333740234375,
+        7.801683044433593
+      ],
+      "parallel": [
+        5.436659313383556,
+        5.439303806849888,
+        5.436661129906064,
+        5.434254237583706,
+        5.435896737234933,
+        5.439788455054874,
+        5.438144138881138,
+        5.43753669375465,
+        5.436329432896206,
+        5.437255859375
+      ]
+    }
+  ],
+  "rmsnorm_affine_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 434,
+          "compute_ops": 1037,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 17,
+          "critical_path_sfu": 3,
+          "loop_iterations": 302,
+          "peak_live_vector_bytes": 15712,
+          "peak_ub_bytes": 115008,
+          "program_count": 1,
+          "reduce_count": 10,
+          "sync_count": 35,
+          "tail_fraction": 0.0026414355992844364,
+          "ub_read_bytes": 81248,
+          "ub_write_bytes": 73632,
+          "v2s_count": 0,
+          "vf_calls": 7
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 10,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 434,
+          "compute_ops": 1018,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 16,
+          "critical_path_sfu": 3,
+          "loop_iterations": 1326,
+          "peak_live_vector_bytes": 7040,
+          "peak_ub_bytes": 222400,
+          "program_count": 1,
+          "reduce_count": 10,
+          "sync_count": 35,
+          "tail_fraction": 0.0018132163323782236,
+          "ub_read_bytes": 336184,
+          "ub_write_bytes": 328136,
+          "v2s_count": 0,
+          "vf_calls": 11
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 10,
+          "tasks": 1,
+          "workers": 1
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 224,
+          "compute_ops": 532,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 16,
+          "critical_path_sfu": 3,
+          "loop_iterations": 76,
+          "peak_live_vector_bytes": 7072,
+          "peak_ub_bytes": 14528,
+          "program_count": 4,
+          "reduce_count": 4,
+          "sync_count": 148,
+          "tail_fraction": 0,
+          "ub_read_bytes": 28768,
+          "ub_write_bytes": 28752,
+          "v2s_count": 0,
+          "vf_calls": 12
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        2.462419336492365,
+        2.461722649468316,
+        2.462913004557292,
+        2.461629694158381,
+        2.4615547873757104,
+        2.4615310322154653,
+        2.4614905463324654,
+        2.461451212565104,
+        2.4614741007486978,
+        2.4615327623155383
+      ],
+      "matched": [
+        1.6971205472946167,
+        1.6971920728683472,
+        1.6973798274993896,
+        1.6969091562124399,
+        1.6971125602722168,
+        1.696881651878357,
+        1.6972169421968006,
+        1.6971553564071655,
+        1.6974263191223145,
+        1.6969473702566964
+      ],
+      "p0": [
+        4.397242736816406,
+        4.39694091796875,
+        4.397013854980469,
+        4.396936950683593,
+        4.396999816894532,
+        4.39682373046875,
+        4.396999206542969,
+        4.396992492675781,
+        4.397767028808594,
+        4.396864929199219
+      ],
+      "parallel": [
+        1.3548689477237654,
+        1.3550075012960552,
+        1.3545742988586427,
+        1.3544887024679302,
+        1.3545144081115723,
+        1.3544320106506347,
+        1.354306667665892,
+        1.354701101044078,
+        1.3550875663757325,
+        1.354598617553711
+      ]
+    }
+  ],
+  "rope_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 24576,
+          "compute_ops": 49152,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 0,
+          "loop_iterations": 51128,
+          "peak_live_vector_bytes": 6496,
+          "peak_ub_bytes": 95232,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 2648,
+          "tail_fraction": 0,
+          "ub_read_bytes": 13860864,
+          "ub_write_bytes": 13697024,
+          "v2s_count": 0,
+          "vf_calls": 1024
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 24576,
+          "compute_ops": 49152,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 0,
+          "loop_iterations": 63416,
+          "peak_live_vector_bytes": 7328,
+          "peak_ub_bytes": 119808,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 2648,
+          "tail_fraction": 0,
+          "ub_read_bytes": 17006592,
+          "ub_write_bytes": 15794176,
+          "v2s_count": 0,
+          "vf_calls": 1024
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        5.126883420077237,
+        5.126624367453835,
+        5.127131722190163,
+        5.126350402832031,
+        5.127017974853516,
+        5.127215298739347,
+        5.1265324679288,
+        5.127657803622159,
+        5.12717021595348,
+        5.1267783425071025
+      ],
+      "p0": [
+        6.561548120835248,
+        6.563452776740579,
+        6.56223476634306,
+        6.5629582124597885,
+        6.563427644617417,
+        6.5630497651941635,
+        6.562305226045496,
+        6.562897626091452,
+        6.5628657621495865,
+        6.561796300551471
+      ]
+    }
+  ],
+  "rope_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 336,
+          "compute_ops": 672,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 0,
+          "loop_iterations": 736,
+          "peak_live_vector_bytes": 6496,
+          "peak_ub_bytes": 42240,
+          "program_count": 4,
+          "reduce_count": 0,
+          "sync_count": 112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 193536,
+          "ub_write_bytes": 188416,
+          "v2s_count": 0,
+          "vf_calls": 32
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 336,
+          "compute_ops": 672,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 0,
+          "loop_iterations": 904,
+          "peak_live_vector_bytes": 7328,
+          "peak_ub_bytes": 52992,
+          "program_count": 4,
+          "reduce_count": 0,
+          "sync_count": 112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 236544,
+          "ub_write_bytes": 217088,
+          "v2s_count": 0,
+          "vf_calls": 32
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.4255170945997362,
+        1.4247051090389102,
+        1.4250581419313109,
+        1.4250308588931435,
+        1.4250312904258826,
+        1.4249935397854099,
+        1.4252374822443181,
+        1.4252687924868102,
+        1.4255490554006476,
+        1.4251072871220576
+      ],
+      "p0": [
+        1.6354478778261128,
+        1.6340624681159632,
+        1.6339305428897632,
+        1.6340042797487173,
+        1.6341016399326609,
+        1.6340164857752182,
+        1.6336730508243336,
+        1.634078306310317,
+        1.6347050522312974,
+        1.6343922401542095
+      ]
+    }
+  ],
+  "sigmoid_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 33280,
+          "core_loop_iterations": 10,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 3584,
+          "peak_live_vector_bytes": 6752,
+          "peak_ub_bytes": 4096,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 5112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 512
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 512,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 33280,
+          "core_loop_iterations": 10,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 32256,
+          "peak_live_vector_bytes": 5408,
+          "peak_ub_bytes": 18432,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 5112,
+          "tail_fraction": 0,
+          "ub_read_bytes": 8388608,
+          "ub_write_bytes": 8388608,
+          "v2s_count": 0,
+          "vf_calls": 1024
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 512,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 32832,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 2240,
+          "peak_live_vector_bytes": 6752,
+          "peak_ub_bytes": 32768,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        2.1624386357326135,
+        2.1629847717285156,
+        2.16232421875,
+        2.162729949951172,
+        2.16230744006587,
+        2.1621017456054688,
+        2.162656097412109,
+        2.162869110107422,
+        2.16205955954159,
+        2.1623805924957873
+      ],
+      "p0": [
+        8.14844458443778,
+        8.143924168178014,
+        8.143291473388672,
+        8.14453615461077,
+        8.146913255964007,
+        8.143142700195312,
+        8.143053872244698,
+        8.144454956054688,
+        8.142410278320312,
+        8.144676208496094
+      ],
+      "parallel": [
+        1.763458498062626,
+        1.7646221037833922,
+        1.7635558081454918,
+        1.7633761744345389,
+        1.763216572423135,
+        1.7630507672419313,
+        1.7632073574378841,
+        1.7634847672259222,
+        1.764707471503586,
+        1.7634425009450605
+      ]
+    }
+  ],
+  "sigmoid_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 112,
+          "compute_ops": 455,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 49,
+          "peak_live_vector_bytes": 6752,
+          "peak_ub_bytes": 4096,
+          "program_count": 7,
+          "reduce_count": 0,
+          "sync_count": 126,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 7
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 7,
+          "workers": 7
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 112,
+          "compute_ops": 455,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 441,
+          "peak_live_vector_bytes": 5408,
+          "peak_ub_bytes": 18432,
+          "program_count": 7,
+          "reduce_count": 0,
+          "sync_count": 126,
+          "tail_fraction": 0,
+          "ub_read_bytes": 114688,
+          "ub_write_bytes": 114688,
+          "v2s_count": 0,
+          "vf_calls": 14
+        },
+        "layout": {
+          "cols": 512,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 7,
+          "workers": 7
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 112,
+          "compute_ops": 476,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 6,
+          "critical_path_sfu": 2,
+          "loop_iterations": 140,
+          "peak_live_vector_bytes": 3904,
+          "peak_ub_bytes": 1024,
+          "program_count": 28,
+          "reduce_count": 0,
+          "sync_count": 504,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 28
+        },
+        "layout": {
+          "cols": 128,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 28,
+          "workers": 28
+        }
+      }
+    },
+    {
+      "fixed": [
+        0.7484839452456121,
+        0.7488680219316816,
+        0.7492892206931601,
+        0.7493415245643029,
+        0.7485038383857353,
+        0.7488835294481734,
+        0.7488317217145647,
+        0.7488862651668183,
+        0.7484053498381501,
+        0.7489312445367133
+      ],
+      "matched": [
+        1.0136248977095992,
+        1.0137110109682437,
+        1.0135909892894603,
+        1.013638107864945,
+        1.0136165618896484,
+        1.0136537905092593,
+        1.0136282179090712,
+        1.013512847620413,
+        1.0136421973552179,
+        1.0136788686116536
+      ],
+      "p0": [
+        1.3872005607508406,
+        1.386844490147844,
+        1.3874287665644778,
+        1.3873342200170589,
+        1.3860301729999012,
+        1.387181342402591,
+        1.3870399571672272,
+        1.3872516338641827,
+        1.3870140751705895,
+        1.3871377798227162
+      ],
+      "parallel": [
+        0.9857487721486135,
+        0.9857460228172509,
+        0.985701152256557,
+        0.9857675007411412,
+        0.9859895618683702,
+        0.9857324136270059,
+        0.98569680978586,
+        0.9857440676007952,
+        0.9857444763183594,
+        0.9856551034109933
+      ]
+    }
+  ],
+  "silu_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 24576,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 2,
+          "loop_iterations": 6392,
+          "peak_live_vector_bytes": 2752,
+          "peak_ub_bytes": 65536,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 3145728,
+          "ub_write_bytes": 3145728,
+          "v2s_count": 0,
+          "vf_calls": 128
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 24576,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 2,
+          "loop_iterations": 22776,
+          "peak_live_vector_bytes": 4256,
+          "peak_ub_bytes": 114688,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 7340032,
+          "ub_write_bytes": 6291456,
+          "v2s_count": 0,
+          "vf_calls": 128
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 24576,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 2,
+          "loop_iterations": 2488,
+          "peak_live_vector_bytes": 5344,
+          "peak_ub_bytes": 16384,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1656,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 128
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 8192,
+          "compute_ops": 24576,
+          "core_loop_iterations": 2,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 2,
+          "loop_iterations": 2296,
+          "peak_live_vector_bytes": 5344,
+          "peak_ub_bytes": 32768,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 1080,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1048576,
+          "ub_write_bytes": 1048576,
+          "v2s_count": 0,
+          "vf_calls": 64
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 64,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.8545968007233182,
+        1.8546834396103682,
+        1.8540995969610699,
+        1.8547705957445049,
+        1.854248046875,
+        1.8542711936821372,
+        1.854003389002913,
+        1.8542880042124603,
+        1.8541392622322872,
+        1.8539230863926774
+      ],
+      "matched": [
+        8.099054609026227,
+        8.09923825945173,
+        8.09885025024414,
+        8.099524361746651,
+        8.100328172956194,
+        8.099181583949498,
+        8.0985472542899,
+        8.099183763776507,
+        8.1044556753976,
+        8.099334171840123
+      ],
+      "p0": [
+        10.296676635742188,
+        10.294653459028764,
+        10.295061284845525,
+        10.295001636851918,
+        10.294721429998225,
+        10.29582353071733,
+        10.293903697620738,
+        10.296526128595525,
+        10.295018282803623,
+        10.296261180530895
+      ],
+      "parallel": [
+        1.662118622750947,
+        1.6619698495575876,
+        1.6617149114608765,
+        1.6620033979415894,
+        1.661942958831787,
+        1.661891474868312,
+        1.6619759192833534,
+        1.661770224571228,
+        1.6617122943584735,
+        1.6616987961989182
+      ],
+      "structure": [
+        1.6742769271608382,
+        1.6742267030658144,
+        1.674163818359375,
+        1.6737925211588542,
+        1.67403564453125,
+        1.673953129695012,
+        1.6738395104041466,
+        1.674020268366887,
+        1.6737547209768584,
+        1.6740134954452515
+      ]
+    }
+  ],
+  "silu_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 385,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 187,
+          "peak_live_vector_bytes": 2752,
+          "peak_ub_bytes": 65536,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 515,
+          "tail_fraction": 0,
+          "ub_read_bytes": 48128,
+          "ub_write_bytes": 56320,
+          "v2s_count": 0,
+          "vf_calls": 3
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 385,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 443,
+          "peak_live_vector_bytes": 4256,
+          "peak_ub_bytes": 114688,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 515,
+          "tail_fraction": 0,
+          "ub_read_bytes": 113664,
+          "ub_write_bytes": 105472,
+          "v2s_count": 0,
+          "vf_calls": 3
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 112,
+          "compute_ops": 336,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 4,
+          "critical_path_sfu": 2,
+          "loop_iterations": 84,
+          "peak_live_vector_bytes": 5344,
+          "peak_ub_bytes": 2048,
+          "program_count": 14,
+          "reduce_count": 0,
+          "sync_count": 252,
+          "tail_fraction": 0,
+          "ub_read_bytes": 14336,
+          "ub_write_bytes": 14336,
+          "v2s_count": 0,
+          "vf_calls": 14
+        },
+        "layout": {
+          "cols": 256,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 14,
+          "workers": 14
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 128,
+          "compute_ops": 385,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 123,
+          "peak_live_vector_bytes": 5344,
+          "peak_ub_bytes": 32768,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 515,
+          "tail_fraction": 0,
+          "ub_read_bytes": 15360,
+          "ub_write_bytes": 23552,
+          "v2s_count": 0,
+          "vf_calls": 2
+        },
+        "layout": {
+          "cols": 4096,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 1,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.344416488835841,
+        1.344154078785966,
+        1.345614774727527,
+        1.3434100680881076,
+        1.3449099470929402,
+        1.3457390785217285,
+        1.344925774468316,
+        1.3455552822206078,
+        1.345107278706115,
+        1.3433908602086508
+      ],
+      "matched": [
+        1.049455333891369,
+        1.04911496089055,
+        1.0492958655724158,
+        1.0493662173931415,
+        1.0493242557232196,
+        1.049217732747396,
+        1.049306062551645,
+        1.0493845572838416,
+        1.04924803513747,
+        1.0492419640994766
+      ],
+      "p0": [
+        5.561404037475586,
+        5.560691452026367,
+        5.561958694458008,
+        5.561066818237305,
+        5.563075256347656,
+        5.559737014770508,
+        5.557812881469727,
+        5.561853408813477,
+        5.560808563232422,
+        5.55846061706543
+      ],
+      "parallel": [
+        0.8259276178956941,
+        0.8259097794841107,
+        0.8259051956293237,
+        0.8257537497613663,
+        0.825899297540838,
+        0.8257936419862689,
+        0.8258643473001351,
+        0.825868190679335,
+        0.8258828249844637,
+        0.8257600597869185
+      ],
+      "structure": [
+        1.2644989189060254,
+        1.2634631628277657,
+        1.263495521983881,
+        1.264124464714664,
+        1.263493914936864,
+        1.2621319792991461,
+        1.2628368030894885,
+        1.264446828557157,
+        1.2632272654566272,
+        1.2638656261355379
+      ]
+    }
+  ],
+  "softmax_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 16896,
+          "compute_ops": 77056,
+          "core_loop_iterations": 12,
+          "critical_path_alu": 67,
+          "critical_path_sfu": 2,
+          "loop_iterations": 37816,
+          "peak_live_vector_bytes": 11392,
+          "peak_ub_bytes": 45184,
+          "program_count": 56,
+          "reduce_count": 512,
+          "sync_count": 4456,
+          "tail_fraction": 0,
+          "ub_read_bytes": 12062720,
+          "ub_write_bytes": 9964544,
+          "v2s_count": 0,
+          "vf_calls": 768
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 16896,
+          "compute_ops": 89344,
+          "core_loop_iterations": 12,
+          "critical_path_alu": 79,
+          "critical_path_sfu": 2,
+          "loop_iterations": 66488,
+          "peak_live_vector_bytes": 11776,
+          "peak_ub_bytes": 69888,
+          "program_count": 56,
+          "reduce_count": 512,
+          "sync_count": 4456,
+          "tail_fraction": 0,
+          "ub_read_bytes": 19402752,
+          "ub_write_bytes": 16288768,
+          "v2s_count": 0,
+          "vf_calls": 768
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 16640,
+          "compute_ops": 71296,
+          "core_loop_iterations": 6,
+          "critical_path_alu": 65,
+          "critical_path_sfu": 2,
+          "loop_iterations": 37432,
+          "peak_live_vector_bytes": 11392,
+          "peak_ub_bytes": 90240,
+          "program_count": 56,
+          "reduce_count": 256,
+          "sync_count": 2792,
+          "tail_fraction": 0,
+          "ub_read_bytes": 12060672,
+          "ub_write_bytes": 9963520,
+          "v2s_count": 0,
+          "vf_calls": 384
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        9.100056574894833,
+        9.099397512582632,
+        9.099264291616587,
+        9.10025904728816,
+        9.09942157451923,
+        9.099276616023136,
+        9.099497281588041,
+        9.099847059983473,
+        9.101862393892729,
+        9.099601158728966
+      ],
+      "matched": [
+        14.198882102966309,
+        14.199763298034668,
+        14.19766902923584,
+        14.198387145996094,
+        14.198219299316406,
+        14.19894027709961,
+        14.197528839111328,
+        14.19974422454834,
+        14.210505485534668,
+        14.198284149169922
+      ],
+      "p0": [
+        14.475668907165527,
+        14.476551055908203,
+        14.47600269317627,
+        14.476079940795898,
+        14.480428695678711,
+        14.476390838623047,
+        14.476309776306152,
+        14.475107192993164,
+        14.4758882522583,
+        14.47632884979248
+      ],
+      "parallel": [
+        8.798870380108173,
+        8.800016549917368,
+        8.799947298490084,
+        8.799214289738583,
+        8.799610431377705,
+        8.798978952261118,
+        8.798873314490685,
+        8.799674400916466,
+        8.799463712252104,
+        8.798905592698317
+      ]
+    }
+  ],
+  "softmax_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 2980,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 26,
+          "critical_path_sfu": 2,
+          "loop_iterations": 960,
+          "peak_live_vector_bytes": 14944,
+          "peak_ub_bytes": 39456,
+          "program_count": 56,
+          "reduce_count": 60,
+          "sync_count": 540,
+          "tail_fraction": 0,
+          "ub_read_bytes": 559120,
+          "ub_write_bytes": 143376,
+          "v2s_count": 0,
+          "vf_calls": 8
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 852,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 29,
+          "critical_path_sfu": 2,
+          "loop_iterations": 816,
+          "peak_live_vector_bytes": 12064,
+          "peak_ub_bytes": 46784,
+          "program_count": 56,
+          "reduce_count": 8,
+          "sync_count": 540,
+          "tail_fraction": 0,
+          "ub_read_bytes": 229408,
+          "ub_write_bytes": 172512,
+          "v2s_count": 0,
+          "vf_calls": 8
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 56
+        }
+      },
+      "pre": {
+        "eligible": true,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 740,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 25,
+          "critical_path_sfu": 2,
+          "loop_iterations": 648,
+          "peak_live_vector_bytes": 11392,
+          "peak_ub_bytes": 39488,
+          "program_count": 56,
+          "reduce_count": 8,
+          "sync_count": 540,
+          "tail_fraction": 0,
+          "ub_read_bytes": 186400,
+          "ub_write_bytes": 143392,
+          "v2s_count": 0,
+          "vf_calls": 8
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        2.5343072580736736,
+        2.534879994946857,
+        2.5342229798782703,
+        2.534373261207758,
+        2.5347992290150034,
+        2.5348296054573947,
+        2.5351949292559954,
+        2.535482362259266,
+        2.534589420665394,
+        2.536139054731889
+      ],
+      "p0": [
+        2.6513712813214556,
+        2.651299794514974,
+        2.6514827449147296,
+        2.651252928234282,
+        2.6507813988662345,
+        2.650741940452939,
+        2.65193325135766,
+        2.651082538423084,
+        2.6518445696149553,
+        2.652436029343378
+      ],
+      "pre": [
+        2.1656329585056677,
+        2.166703338623047,
+        2.1656607833563113,
+        2.16666748046875,
+        2.1666162109375,
+        2.1666446760589,
+        2.1660006713867186,
+        2.1661375427246092,
+        2.1664653104894303,
+        2.1668569946289065
+      ]
+    }
+  ],
+  "sum_reduce_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 4096,
+          "compute_ops": 12288,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 34,
+          "critical_path_sfu": 0,
+          "loop_iterations": 6528,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 16450,
+          "program_count": 56,
+          "reduce_count": 4096,
+          "sync_count": 1688,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1574144,
+          "ub_write_bytes": 1574144,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 4096,
+          "compute_ops": 12288,
+          "core_loop_iterations": 3,
+          "critical_path_alu": 34,
+          "critical_path_sfu": 0,
+          "loop_iterations": 6528,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 16450,
+          "program_count": 56,
+          "reduce_count": 4096,
+          "sync_count": 1688,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1574144,
+          "ub_write_bytes": 1574144,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 2048,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      }
+    },
+    {
+      "fixed": [
+        8.162506648472377,
+        8.165625435965401,
+        8.159683772495814,
+        8.15927233014788,
+        8.162497929164342,
+        8.157909938267299,
+        8.161326272147042,
+        8.156770978655134,
+        8.162731715611049,
+        8.161353519984655
+      ],
+      "p0": [
+        8.524524982158955,
+        8.522820692795973,
+        8.524157010591948,
+        8.52672870342548,
+        8.522129352276142,
+        8.526100158691406,
+        8.527374854454628,
+        8.524568411020132,
+        8.520750779371996,
+        8.527881328876202
+      ]
+    }
+  ],
+  "sum_reduce_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 64,
+          "compute_ops": 196,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 18,
+          "critical_path_sfu": 0,
+          "loop_iterations": 140,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 8258,
+          "program_count": 4,
+          "reduce_count": 64,
+          "sync_count": 72,
+          "tail_fraction": 0,
+          "ub_read_bytes": 24616,
+          "ub_write_bytes": 31784,
+          "v2s_count": 0,
+          "vf_calls": 12
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 64,
+          "compute_ops": 196,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 18,
+          "critical_path_sfu": 0,
+          "loop_iterations": 140,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 8258,
+          "program_count": 4,
+          "reduce_count": 64,
+          "sync_count": 72,
+          "tail_fraction": 0,
+          "ub_read_bytes": 24616,
+          "ub_write_bytes": 31784,
+          "v2s_count": 0,
+          "vf_calls": 12
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 56,
+          "compute_ops": 168,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 16,
+          "critical_path_sfu": 0,
+          "loop_iterations": 96,
+          "peak_live_vector_bytes": 2928,
+          "peak_ub_bytes": 7234,
+          "program_count": 4,
+          "reduce_count": 56,
+          "sync_count": 64,
+          "tail_fraction": 0,
+          "ub_read_bytes": 21544,
+          "ub_write_bytes": 21544,
+          "v2s_count": 0,
+          "vf_calls": 8
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.1557460584138568,
+        1.1559767364173807,
+        1.1558143940377743,
+        1.1556974370428856,
+        1.1557829204358552,
+        1.1558686908922697,
+        1.155792642146983,
+        1.1557389108758225,
+        1.1558210674085114,
+        1.155954300729852
+      ],
+      "matched": [
+        1.1388151469983552,
+        1.1390085320723684,
+        1.1389002749794408,
+        1.1388630817845924,
+        1.1389639603464228,
+        1.138872362903713,
+        1.1389056557103208,
+        1.13884703318278,
+        1.1389269828796387,
+        1.1389073530832927
+      ],
+      "p0": [
+        1.2068563673231336,
+        1.2071234734503777,
+        1.2063290103451236,
+        1.206479753766741,
+        1.2062196836366759,
+        1.206543974824004,
+        1.2063581026517427,
+        1.2064925812102936,
+        1.2064261002974077,
+        1.2062762752994076
+      ],
+      "parallel": [
+        1.1822707964026409,
+        1.181959718138307,
+        1.1822100100309954,
+        1.1819132322906165,
+        1.1819332491966985,
+        1.181902263475501,
+        1.1817952031674592,
+        1.182020043814054,
+        1.1818800075079805,
+        1.1818643385364163
+      ]
+    }
+  ],
+  "swiglu_128_2048": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 12288,
+          "compute_ops": 32768,
+          "core_loop_iterations": 32,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 5256,
+          "peak_live_vector_bytes": 7904,
+          "peak_ub_bytes": 20480,
+          "program_count": 8,
+          "reduce_count": 0,
+          "sync_count": 2376,
+          "tail_fraction": 0,
+          "ub_read_bytes": 3670016,
+          "ub_write_bytes": 3670016,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 8
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 12288,
+          "compute_ops": 32768,
+          "core_loop_iterations": 32,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 29832,
+          "peak_live_vector_bytes": 7072,
+          "peak_ub_bytes": 40960,
+          "program_count": 8,
+          "reduce_count": 0,
+          "sync_count": 2376,
+          "tail_fraction": 0,
+          "ub_read_bytes": 9961472,
+          "ub_write_bytes": 8912896,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 8
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 12288,
+          "compute_ops": 32768,
+          "core_loop_iterations": 6,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 3256,
+          "peak_live_vector_bytes": 7264,
+          "peak_ub_bytes": 12288,
+          "program_count": 56,
+          "reduce_count": 0,
+          "sync_count": 2808,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1572864,
+          "ub_write_bytes": 1572864,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 56
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 12288,
+          "compute_ops": 32768,
+          "core_loop_iterations": 32,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 3208,
+          "peak_live_vector_bytes": 7264,
+          "peak_ub_bytes": 12288,
+          "program_count": 8,
+          "reduce_count": 0,
+          "sync_count": 2376,
+          "tail_fraction": 0,
+          "ub_read_bytes": 1572864,
+          "ub_write_bytes": 1572864,
+          "v2s_count": 0,
+          "vf_calls": 256
+        },
+        "layout": {
+          "cols": 1024,
+          "ntiles": 2,
+          "rows": 1,
+          "tasks": 128,
+          "workers": 8
+        }
+      }
+    },
+    {
+      "fixed": [
+        12.005171203613282,
+        12.004949951171875,
+        12.009738159179687,
+        12.006727600097657,
+        12.005561828613281,
+        12.007257080078125,
+        12.005106353759766,
+        12.00530548095703,
+        12.00843505859375,
+        12.006431579589844
+      ],
+      "matched": [
+        10.893719759854404,
+        10.893496426669033,
+        10.89582685990767,
+        10.901603698730469,
+        10.895601445978338,
+        10.894064469770951,
+        10.896050262451173,
+        10.893910494717685,
+        10.894271850585938,
+        10.895597284490412
+      ],
+      "p0": [
+        51.92333984375,
+        51.92252095540365,
+        51.922607421875,
+        51.96683247884115,
+        51.91914367675781,
+        51.92060852050781,
+        51.93255106608073,
+        51.92147318522135,
+        51.931905110677086,
+        51.92601521809896
+      ],
+      "parallel": [
+        2.000887976752387,
+        1.999827914767795,
+        1.9997520446777344,
+        1.9997364390980115,
+        2.0000599254261364,
+        2.000223513002749,
+        1.999963265878183,
+        2.0009608875621447,
+        1.9992150046608665,
+        2.0006676413796165
+      ],
+      "structure": [
+        4.75432809193929,
+        4.753871751868206,
+        4.754129091898601,
+        4.757938882578975,
+        4.754853953485903,
+        4.757327397664388,
+        4.753550847371419,
+        4.7566661005434785,
+        4.753395412279212,
+        4.755916097889775
+      ]
+    }
+  ],
+  "swiglu_4_896": [
+    {
+      "fixed": {
+        "eligible": true,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 448,
+          "core_loop_iterations": 4,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 77,
+          "peak_live_vector_bytes": 7904,
+          "peak_ub_bytes": 17920,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 45,
+          "tail_fraction": 0,
+          "ub_read_bytes": 50176,
+          "ub_write_bytes": 50176,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 1
+        }
+      },
+      "p0": {
+        "eligible": false,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 448,
+          "core_loop_iterations": 4,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 413,
+          "peak_live_vector_bytes": 7072,
+          "peak_ub_bytes": 35840,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 45,
+          "tail_fraction": 0,
+          "ub_read_bytes": 136192,
+          "ub_write_bytes": 121856,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 1
+        }
+      },
+      "parallel": {
+        "eligible": true,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 448,
+          "core_loop_iterations": 1,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 52,
+          "peak_live_vector_bytes": 7264,
+          "peak_ub_bytes": 10752,
+          "program_count": 4,
+          "reduce_count": 0,
+          "sync_count": 72,
+          "tail_fraction": 0,
+          "ub_read_bytes": 21504,
+          "ub_write_bytes": 21504,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 4
+        }
+      },
+      "structure": {
+        "eligible": true,
+        "features": {
+          "cast_count": 168,
+          "compute_ops": 448,
+          "core_loop_iterations": 4,
+          "critical_path_alu": 5,
+          "critical_path_sfu": 2,
+          "loop_iterations": 49,
+          "peak_live_vector_bytes": 7264,
+          "peak_ub_bytes": 10752,
+          "program_count": 1,
+          "reduce_count": 0,
+          "sync_count": 45,
+          "tail_fraction": 0,
+          "ub_read_bytes": 21504,
+          "ub_write_bytes": 21504,
+          "v2s_count": 0,
+          "vf_calls": 4
+        },
+        "layout": {
+          "cols": 896,
+          "ntiles": 1,
+          "rows": 1,
+          "tasks": 4,
+          "workers": 1
+        }
+      }
+    },
+    {
+      "fixed": [
+        1.8767560761550377,
+        1.8766354059768935,
+        1.8766566309435615,
+        1.876733977219154,
+        1.8766804064734508,
+        1.876672415897764,
+        1.8766745874437236,
+        1.8765688444438733,
+        1.8768281607792294,
+        1.876531535181506
+      ],
+      "matched": [
+        2.1269816978304994,
+        2.127370497759651,
+        2.1266705439640927,
+        2.1268401512732873,
+        2.127480286818284,
+        2.127100776223575,
+        2.1266941657433143,
+        2.126905553481158,
+        2.126524382946538,
+        2.127155528349035
+      ],
+      "p0": [
+        6.2630432976616754,
+        6.262603759765625,
+        6.263005998399523,
+        6.263082716200087,
+        6.264129214816624,
+        6.262764824761285,
+        6.262547387017144,
+        6.264773050944011,
+        6.262732611762153,
+        6.2627686394585504
+      ],
+      "parallel": [
+        0.8241352925773795,
+        0.8242311550460699,
+        0.8242424130439758,
+        0.8243537093653823,
+        0.8242044737844756,
+        0.8242598671949547,
+        0.8243074345409422,
+        0.8240621995556262,
+        0.8241356611251831,
+        0.8240708795212607
+      ],
+      "structure": [
+        1.0872942866111288,
+        1.0871489715576172,
+        1.0873935583866003,
+        1.087176284790039,
+        1.0871525003452494,
+        1.0872232456399937,
+        1.0870309167978716,
+        1.0869691636827257,
+        1.08698101432956,
+        1.0869957196830522
+      ]
+    }
+  ]
+}

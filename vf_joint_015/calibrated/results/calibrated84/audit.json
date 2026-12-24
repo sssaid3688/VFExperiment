@@ -1,0 +1,48 @@
+{
+  "packages": [
+    {
+      "file": "calibrated84.tar.gz",
+      "sha256": "9160c8adf14347b19be42341bab29e34ed4e8a86316894cf22a9153ec217fd9a",
+      "sidecar": true,
+      "schedule": "feaf15ea65ea0ad886598ebe1468ad6874cc520aaa8b8ebf5aa721d297b27c09",
+      "decision_code": "a5912c77e1c70c9f69d227febc7a7a3f7051f47a04d0346ec3d5cfb7e3caf978",
+      "space": "4c13586e633756cb928a31e31912c97ea39056108a7a4bfd77be1df1a682bb6d",
+      "outcome": true
+    }
+  ],
+  "package_case_counts": {
+    "PASS": 84
+  },
+  "unique_cases": 84,
+  "arms": 284,
+  "events": 2840,
+  "verified_pass": true,
+  "dropped_repeat_policy": "first complete verified run per coordinate in input order",
+  "overall": {
+    "group": "all",
+    "n": 84,
+    "different_launch": 40,
+    "missed_oracle_gt2": 4,
+    "regress_fixed_gt2": 3,
+    "median_score_us": 52.028,
+    "median_jit_all_vf_ms": 5408.3124765,
+    "median_jit_fixed_ms": 2723.7912845,
+    "model_vs_fixed": 1.4219041304205813,
+    "model_vs_fixed_raw": 1.4219041304205813,
+    "model_vs_p0": 2.4267221816680076,
+    "model_vs_p0_raw": 2.4282534836608125,
+    "model_vs_matched_raw": 1.692435999716279,
+    "fixed_vs_p0": 1.7066707450594536,
+    "model_vs_matched": 1.6926112081466596,
+    "geometry_p0_x": 1.4337150610772393,
+    "model_vs_traffic": 1.0742437863424867,
+    "model_vs_original_tile": 1.2203787498926302,
+    "original_tile_vs_fixed": 1.1651334723303577,
+    "model_vs_structure": 1.2291457606979574,
+    "model_vs_ub_core": 1.0760573120709234,
+    "model_vs_parallel_first": 1.0476329058030782,
+    "model_vs_stable_ub": 1.0742437863424867,
+    "oracle_over_model": 1.001988031781417,
+    "oracle_over_traffic": 1.0763794171307253
+  }
+}

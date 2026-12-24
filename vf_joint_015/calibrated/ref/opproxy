@@ -1,0 +1,14 @@
+#!@VF_VENV@/bin/python
+from pathlib import Path
+import sys,os
+J=Path(__file__).resolve().parent;R=Path('@VF_STUDY_ROOT@')
+sys.path.insert(0,str(R))
+from model_runtime import proxy
+# Fixed development candidates, no model release, no model schedule assumptions.
+code=Path(proxy.__file__).read_text()
+line="selected=pilot_arm(config,arm,trace,source)"
+assert code.count(line)==1 and os.environ['VF_STANDALONE']=='development'
+code=code.replace(line,"assert not trace and source['runtime_value_scope']['kind']=='dynamic_runtime'")
+context=dict(vars(proxy));context['__file__']=str(Path(__file__).resolve())
+exec(compile(code,__file__,'exec'),context)
+raise SystemExit(context['main']())

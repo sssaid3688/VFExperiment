@@ -1,0 +1,5 @@
+#!@VF_VENV@/bin/python
+import sys
+sys.path.insert(0,'@VF_STUDY_ROOT@')
+from model_runtime.proxy import main
+raise SystemExit(main())

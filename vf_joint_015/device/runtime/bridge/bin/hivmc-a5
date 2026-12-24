@@ -1,0 +1,61 @@
+#!@VF_VENV@/bin/python
+"""Experiment-scoped AIV compatibility bridge; fails closed on lost noinline."""
+import hashlib,json,os,re,shutil,subprocess,sys,threading,time
+from pathlib import Path
+root=Path(os.environ['VF_CASE_DIR'])/'lowering'
+args=sys.argv[1:];tag=f'{time.time_ns()}_{os.getpid()}';dst=root/'calls'/tag;dst.mkdir(parents=True)
+inp=Path(args[0]);original=inp.read_text()
+assert 'hivm.module_core_type' in original,'Missing declared core type'
+assert 'passthrough' not in original,'Do not overwrite upstream passthrough'
+n=original.count('hacc.noinline');translated=original.replace('hacc.noinline','passthrough = ["noinline"]')
+# Audit the *named* source functions, not a filtered subset of their lowered
+# spellings.  The former count-only gate looked solely for 1-D load/store
+# helpers, while also counting 2-D and copy helpers in ``n``; that produced
+# false failures despite the LLVM retaining every source noinline attribute.
+expected_names=[]
+for match in re.finditer(r'func\.func\s+(?:private\s+)?@([^\s(]+).*?attributes\s*\{(.*?)\}',original,re.S):
+ if 'hacc.noinline' in match.group(2):expected_names.append(match.group(1))
+lib=Path('@VF_CANN_ROOT@/tools/bishengir/lib/meta_op.aiv.c310.bc');assert lib.is_file()
+for kind,stem in [('aiv','aiv'),('aic','aic'),('mix_aiv','mix.aiv'),('mix_aic','mix.aic')]:
+ bc=lib.parent/('meta_op.'+stem+'.c310.bc');assert bc.is_file()
+ if 'hivm.'+kind+'_bitcode' not in translated:
+  translated=translated.replace('module attributes {','module attributes {hivm.'+kind+'_bitcode = #hivm.'+kind+'_bitcode<"'+str(bc)+'">, ',1)
+(dst/'original.mlir').write_text(original);new=dst/'translated.mlir';new.write_text(translated)
+(dst/'bridge_proxy.py.snapshot').write_bytes(Path(__file__).read_bytes())
+args[0]=str(new);args=[a for a in args if not a.startswith('--save-temps=')]
+real='@VF_CANN_ROOT@/bin/hivmc-a5'
+output=Path(args[args.index('-o')+1]);assert str(output.resolve()).startswith('@VF_STUDY_ROOT@/tmp/')
+stop=threading.Event();seen=set()
+def observe():
+ while not stop.is_set():
+  for f in output.parent.glob(output.stem+'*.ll'):
+   try:
+    raw=f.read_bytes();key=(f.name,hashlib.sha256(raw).hexdigest())
+    if key not in seen:seen.add(key);(dst/(f.name+'.'+key[1][:12]+'.snapshot')).write_bytes(raw)
+   except FileNotFoundError:pass
+  stop.wait(.005)
+thread=threading.Thread(target=observe);thread.start()
+env=os.environ.copy();env.pop('BISHENG_INSTALL_PATH',None)
+try:p=subprocess.run([real,*args],cwd=dst,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=120)
+finally:stop.set();thread.join()
+(dst/'stdout.txt').write_bytes(p.stdout);(dst/'stderr.txt').write_bytes(p.stderr)
+evidence=[]
+for name in expected_names:
+ matches=[]
+ for f in dst.glob('*.ll.*.snapshot'):
+  text=f.read_text(errors='replace');attrs={m[1]:m[2] for m in re.finditer(r'^attributes #(\d+) = \{(.*?)\}',text,re.M)}
+  for line in text.splitlines():
+   if line.startswith(('declare ','define ')) and (('@'+name+'(') in line or ('@_mlir_ciface_'+name+'(') in line):
+    matches.append({'file':f.name,'line':line,'noinline':any(re.search(r'\bnoinline\b',attrs.get(i,'')) for i in re.findall(r'#(\d+)',line))})
+ evidence.append({'function':name,'matches':matches,'noinline':any(item['noinline'] for item in matches)})
+qualified=(n==0 or (len(expected_names)==n and all(item['noinline'] for item in evidence)))
+obj=output.with_suffix('.o')
+report={'real_compiler':real,'argv':args,'replacement_count':n,'expected_noinline_functions':expected_names,'llvm_noinline_evidence':evidence,'semantic_retention_gate':qualified,'returncode':p.returncode,'object':str(obj),'object_exists':obj.is_file(),'object_sha256':hashlib.sha256(obj.read_bytes()).hexdigest() if obj.is_file() else None,'original_sha256':hashlib.sha256(original.encode()).hexdigest(),'translated_sha256':hashlib.sha256(translated.encode()).hexdigest(),'aiv_library_sha256':hashlib.sha256(lib.read_bytes()).hexdigest()}
+upper=os.environ.get('VF_COMPILER_COMMAND_PATH')
+if upper:
+ report['upper_compiler_command']=upper;report['upper_compiler_command_sha256']=hashlib.sha256(Path(upper).read_bytes()).hexdigest()
+(dst/'report.json').write_text(json.dumps(report,indent=2));sys.stdout.buffer.write(p.stdout);sys.stderr.buffer.write(p.stderr)
+if not qualified:print('FAIL_CLOSED: noinline retention not proved',file=sys.stderr);sys.exit(3)
+if p.returncode:sys.exit(p.returncode)
+if not obj.is_file():print('FAIL_CLOSED: expected object missing',file=sys.stderr);sys.exit(4)
+shutil.copyfile(obj,dst/'kernel.o')

@@ -1,0 +1,104 @@
+{
+  "archive": "48d28bc6deecec692db4063c2f19089fb4a66631a183f647e0e90903c2c13810",
+  "ready": {
+    "mistral_b1_s128_g32": "6a60a80cd07e1916037e625be9efd14cbd6c80f9260f305607ec0123e7344901",
+    "mistral_b4_s512_g64": "81b55f91889e76e8869570285145ec42882ade46862c87a87d25cca3fe92c934",
+    "mistral_b16_s1024_g32": "b5a1eb82b219927159962abb94f1b6598cc75a8c8360a75618b3d795b49659fc",
+    "deepseek_b1_s128_g32": "ecc01852d8f7efff4ae95aefa44a454ad10380ceb926427300f949b27534bd21",
+    "deepseek_b4_s512_g64": "fe34b9401824f56a6d89a7d1ce3c9024ed1632ec164cf29d3f8a0f4da1fb5a55",
+    "deepseek_b16_s1024_g32": "378daabf539cbdcea069764d298a8defcf4efdce9550f56faaca3e41597cff83",
+    "yi_b1_s128_g32": "03564b4a07c8a2b3e2c00ff6f3863cb1a4d2444574115f42a0519aa856a64ff2",
+    "yi_b4_s512_g64": "5f4b21e24508126843b5c578bc0e3e3dcfcbc2f02f0db7b18bf02da6cfc0d4d2",
+    "yi_b16_s1024_g32": "034ff7b5656419970b1101c74b073fbb0caf3e53d99438db9819f1d7c9b95c50",
+    "llama_b1_s128_g32": "06c6a222a6d098bdc9268dd6f4d4ca0097e3edec1c63160879f10ee69d8520a5",
+    "llama_b4_s512_g64": "9c4331789c01e00a833110abe74af5769959402625e4c38fb2549e99b25a43e7",
+    "llama_b16_s1024_g32": "affe88c8b6a8834b8a19751b469ab496839c5a61162bb65ad5735ca76f9eb27f",
+    "olmo_b1_s128_g32": "c8c44f9361abda4019ba1af4a87b69118c1f61d1219d17813011d02afd141580",
+    "olmo_b4_s512_g64": "10b926c2b4368e11ea441e420e198eb85f4dd418f69d36a9fc33b292972f21bd",
+    "olmo_b16_s1024_g32": "84b25edd7c9351011a7eb0b93d55ac0249a326f173c316aca1469ac77084e499",
+    "falcon_b1_s128_g32": "0b94d58104df6096c58de6ec9400e0fcd7acc0e396a08eac2fdba6359f7a0e7b",
+    "falcon_b4_s512_g64": "c442a4c7809ba870a11795af815336c510cf31656e183bcb398b9f56108db40f",
+    "falcon_b16_s1024_g32": "a76de7ebb0a49ebf575b528cc94b1a687fbc9fbc44db80cefda4047df3063034"
+  },
+  "schedule": {
+    "version": "vf015-service-2",
+    "menu": [
+      "causal",
+      "group",
+      "vector",
+      "guard-short-row"
+    ],
+    "models": [
+      "mistral",
+      "deepseek",
+      "yi",
+      "llama",
+      "olmo",
+      "falcon"
+    ],
+    "requests": [
+      [
+        1,
+        128,
+        32
+      ],
+      [
+        4,
+        512,
+        64
+      ],
+      [
+        16,
+        1024,
+        32
+      ]
+    ],
+    "reference": "VF013 Staged on the same compiler, default Triton launch",
+    "scope": "No GEMM tiling changes. Original QK and PV FP16 rounding, unchanged KV column tile. Causal prefill clipping, GQA head grouping and vector launch alternatives.",
+    "aggregation": "10 paired full generations per coordinate, median time ratio then equally weighted geometric mean, raw latency and same code and launch normalized both reported",
+    "guard": "Original row-local vector_kernel for fewer than 56 rows after the short-grid VEC alignment failure. Flat activations are separate."
+  },
+  "source": {
+    "llm_engine.py": "165eff74d9aa3088616c16db4ee05a8b7516fa875bb48946398c008617b654f1",
+    "llm_kernels.py": "61c8061afa574602aafa5d586219926694f0eeef1a3a3e3724c258523bf35e59",
+    "adapter15.py": "de77c186287dd421ef84c6ba5cb4e58ed648e72e16619cdacff2dc475134a12a",
+    "triton_guard.py": "03e44d682972761e651a513ac960a8eb2cf8beafe9cf9199d76adac8d078e7b3",
+    "measure.py": "0ac2f0cd623f2316c41722ff5d97e46494771b8f2a342516f23e2b31b0ac4990",
+    "plan.py": "7c08c3d290ccde2d646fe439305c81b24dd54157afbd3fb0c2bb8ab676c332bf",
+    "candidate_plugin.py": "bffeeab453bac30366fd1d6de512b90e1287f1d7a8e33fe199a46dcc138a88fa",
+    "build015.py": "d2d93904323d47725584c648c4959b0bdd0690559b224abfad709fd9b65ea491",
+    "env015.sh": "f8019f488d893014428f8f578e54ea2c12cd750ec2910e78b2299945e812fef4",
+    "availability.py": "378f03776557af13eb124715a50a0b81b9ae692ae9b9bf4df26df7f4d9176080",
+    "frozen13.json": "6a330e8c8994c1a010be6b49bb6b19dc518957a46e5e4d192cc4430db9d4dae9",
+    "schedule": "f5e4ced225dbebde57c7517762fc09d6d03e99e5c4da4c5167c2896f3a8c2895",
+    "config": "a8bd3f812d7815a6843fc530d7b1f03a57c9dc31c8a76acda389b0d3d2fd66b2"
+  },
+  "inputs": {
+    "mistral_b1_s128_g32": "fb3bae72e3638c9a8f00db26ab3ec32cad4916385aa1c5ce3024e1b6c3e6d929",
+    "mistral_b4_s512_g64": "6a3b06ccf1567e0dfb009d694e924aed4a67c73c25d75e1d1bed5e88920d2e01",
+    "mistral_b16_s1024_g32": "10507933d5db1f89b062c19856be00c9b29b414c1fd62f8553bc9f3ccfc43788",
+    "deepseek_b1_s128_g32": "0e5e716c4633f905f662cc7bf2ec3a3f9a1033f2b44faeabd45c188918d7ad0f",
+    "deepseek_b4_s512_g64": "8a2d471d1c9d48ea2d7759737826e6941d6ac1f636f84cf217c020f1bfe0bf26",
+    "deepseek_b16_s1024_g32": "c77d43fe30999241666e0224b16019653ec7705a81e633f72533b40456b5d884",
+    "yi_b1_s128_g32": "b9a02344bf942832cd738e295547d6ad3b23c02b6b48f25980b0d5e22c1f3b85",
+    "yi_b4_s512_g64": "f7f05cf716cc6db7598b1d34cb7612fc54c88378ba7ba06c599cbe21964ec06c",
+    "yi_b16_s1024_g32": "e0f6a2fef6a97f6ef8fc380381227d87d5b9f7e87c70805aa9d3e8351397a0ac",
+    "llama_b1_s128_g32": "20c2c899b03d40b2e916d07fbb04cdb007d2bd575dab46723e7e121f25edcd17",
+    "llama_b4_s512_g64": "f4da69fc558cdd158689744ab17d872e06abe8a64edb9f1c6a8086aab98bc01e",
+    "llama_b16_s1024_g32": "7a9ffc536138d00d5dc6a64a046ef4ef4bff3f04327cbf7dfee18b79e26cbcad",
+    "olmo_b1_s128_g32": "d34161a0c05b4d34b2c23b17dbc034fb777d0d3f693593c058dc6d80d5c796c5",
+    "olmo_b4_s512_g64": "a6cec562ecb483da065725b536af1a1418325e93d3b50600f12b760aaadfeed2",
+    "olmo_b16_s1024_g32": "e1f9f8d7bbab8f26e417fc80223b989483cf591f90d0217483d8be90d4dddfcf",
+    "falcon_b1_s128_g32": "e9dcc2405a68d61cd74c7aa504595da8d3fbdf18975d82c87fc0355e6b8a2848",
+    "falcon_b4_s512_g64": "06aa733bd81bc149fe7aae01ea3859ea276587047d39e4bc0d6c43a1c1919fc1",
+    "falcon_b16_s1024_g32": "a3bb2ebe31c73db0d6e680f70107bd3e3e8c5eb306f2a6e1e32cbf1fd634a7b5"
+  },
+  "metadata": {
+    "mistral": "77b8a7c776ef0ffdefcda76665a8ad016984706574ee8729f39eb889d17f5b2d",
+    "deepseek": "324f6ac7f81296b4d21c57b0e62681c1c72216b4033d57e234892015c5da1bf9",
+    "yi": "b3fa73f391be2a657112757a412ed4b8577fe07d95fc7ef0e6f3e10801202bc2",
+    "llama": "177cff86d0ef95d71752e91e1739ed75901494e15dc68a290b42553c7e2e9831",
+    "olmo": "2c66332c4a0f5ce2e5c5cd8aa072dece60cb70518d936c170fb573490dce04e2",
+    "falcon": "b4be03dee74db098d349a753f54832d9e1014daf7df5e1df4ef389b2287f8c9f"
+  }
+}

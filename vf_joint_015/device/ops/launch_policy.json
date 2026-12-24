@@ -1,0 +1,153 @@
+{
+  "schema": "affine-common-launch-v1",
+  "operator": "rmsnorm_affine",
+  "selected": {
+    "896": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 10,
+      "cols": 896
+    },
+    "1024": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 10,
+      "cols": 1024
+    },
+    "2048": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 8,
+      "cols": 2048
+    },
+    "4096": {
+      "name": "rows3_fullN",
+      "environment": {
+        "VF_EXTENSION_ROWS": "3"
+      },
+      "rows": 3,
+      "cols": 4096
+    },
+    "4864": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 2,
+      "cols": 4864
+    },
+    "5120": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 2,
+      "cols": 5120
+    },
+    "6656": {
+      "name": "upstream_default",
+      "environment": {},
+      "rows": 2,
+      "cols": 6656
+    },
+    "8192": {
+      "name": "rows1_fullN",
+      "environment": {
+        "VF_EXTENSION_ROWS": "1"
+      },
+      "rows": 1,
+      "cols": 8192
+    },
+    "11008": {
+      "name": "rows1_cols8192",
+      "environment": {
+        "VF_EXTENSION_ROWS": "1",
+        "VF_EXTENSION_COLS": "8192"
+      },
+      "rows": 1,
+      "cols": 8192
+    },
+    "16384": {
+      "name": "rows1_cols8192",
+      "environment": {
+        "VF_EXTENSION_ROWS": "1",
+        "VF_EXTENSION_COLS": "8192"
+      },
+      "rows": 1,
+      "cols": 8192
+    }
+  },
+  "selection_uses_latency": false,
+  "compatibility_result": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/result.json",
+  "compatibility_result_sha256": "83978da8fdc1e209b198ff8d0555e63a1b38bae000120dd10825712e462994a0",
+  "compatibility_evidence": [
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/896/upstream_default/paired.json",
+      "sha256": "57f19d092c37f650de68aea238b71ccdbe5668729d008460b409361eb8601283",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/1024/upstream_default/paired.json",
+      "sha256": "5ae6d7fe12fe1971435cc7f6fcdcf6b55d22190f5d34dfb501bdaace859001bc",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/2048/upstream_default/paired.json",
+      "sha256": "e0253a23a8f925451937b47b28facbb11573fecdf064b24639d9ea683a9f86ad",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/4096/upstream_default/paired.json",
+      "sha256": "d0b14168b712c14de3a5e62b66c6d3956e90950945a2586bc23324bcce31ecea",
+      "status": "FAIL"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/4096/rows3_fullN/paired.json",
+      "sha256": "194af2cf0325b58c036dea497a3c1d0bd20bdf65b5f0e8f904aa1a0f988ab792",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/4864/upstream_default/paired.json",
+      "sha256": "864f239c2fbbee7214e681212b7ec361f386515d5871df48d76572f1fc70c1e4",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/5120/upstream_default/paired.json",
+      "sha256": "920a9da4c21a1f14288a811187b8e1861796ee7d4b4c14de5c8bd4410ed6c8a6",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/6656/upstream_default/paired.json",
+      "sha256": "d22c3efd7b557dfae7fcd7bc00c032099f3cf589d9a8d6b75693243dc638f410",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/8192/upstream_default/paired.json",
+      "sha256": "5b035ee015a44e99ed4ec4d2d426b189efdd419d227f3dd7cc2c60d595874180",
+      "status": "FAIL"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/8192/rows1_fullN/paired.json",
+      "sha256": "4f4762a273febccbd3e69e18c0d8f0768577b2e2dd4bc5da1e8e3d9cf1bca080",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/11008/upstream_default/paired.json",
+      "sha256": "ba628d9488f144c0b0c44fa8e06d11459787f3db3c191b754367003362b269ae",
+      "status": "FAIL"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/11008/rows1_cols8192/paired.json",
+      "sha256": "47e028cde1aee073520c413b368fdccccbcbd6cb7a4e8e18405d10d707f3dced",
+      "status": "PASS"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/16384/upstream_default/paired.json",
+      "sha256": "b32c242746b463987e506d9fca7e3ba9d8d08c649aeb929eade8b2fdbe5fe504",
+      "status": "FAIL"
+    },
+    {
+      "path": "@VF_LOCK_ROOT@/diagnostics/affine_resource_preflight_v1/runs/16384/rows1_cols8192/paired.json",
+      "sha256": "e6c1cc76b5af31f03d580e8e655246741b8e9253dfdf59ac5015ab3d07b4524a",
+      "status": "PASS"
+    }
+  ],
+  "grid": "Recompute min(vectorcores,ceil(M/effective rowBLOCK)) identically for A/B",
+  "scope": "Common fixed launch policy; revalidate corrected grid before timing; original kernel math unchanged"
+}

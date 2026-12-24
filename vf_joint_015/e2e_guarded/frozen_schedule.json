@@ -1,0 +1,38 @@
+{
+  "version": "vf015-service-2",
+  "menu": [
+    "causal",
+    "group",
+    "vector",
+    "guard-short-row"
+  ],
+  "models": [
+    "mistral",
+    "deepseek",
+    "yi",
+    "llama",
+    "olmo",
+    "falcon"
+  ],
+  "requests": [
+    [
+      1,
+      128,
+      32
+    ],
+    [
+      4,
+      512,
+      64
+    ],
+    [
+      16,
+      1024,
+      32
+    ]
+  ],
+  "reference": "VF013 Staged on the same compiler, default Triton launch",
+  "scope": "No GEMM tiling changes. Original QK and PV FP16 rounding, unchanged KV column tile. Causal prefill clipping, GQA head grouping and vector launch alternatives.",
+  "aggregation": "10 paired full generations per coordinate, median time ratio then equally weighted geometric mean, raw latency and same code and launch normalized both reported",
+  "guard": "Original row-local vector_kernel for fewer than 56 rows after the short-grid VEC alignment failure. Flat activations are separate."
+}

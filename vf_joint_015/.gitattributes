@@ -1,0 +1,4 @@
+# The pinned compiler and device source hashes depend on exact source bytes.
+* -text
+*.png binary
+*.pdf binary

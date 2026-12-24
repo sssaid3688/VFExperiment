@@ -1,0 +1,234 @@
+{
+  "source": "5b6f6d306d6b7631018fe839d7dfa288be45e3bbfa1667a690b257d46ddd73af",
+  "rows": 31,
+  "features": [
+    "ub_work",
+    "alu_work",
+    "reduction_span",
+    "loops",
+    "sync",
+    "vf_entries",
+    "grid_issue",
+    "serial_tiles",
+    "statistic_round_trips",
+    "live_vector",
+    "ub_pressure",
+    "total_ub",
+    "control_fanout",
+    "narrow_dispatch"
+  ],
+  "weights": [
+    0.226718453855544,
+    0.0,
+    0.0,
+    0.029362722162978663,
+    0.18567117764634425,
+    0.0,
+    0.0,
+    0.0,
+    0.3060309009462471,
+    0.0,
+    0.060051954446534835,
+    0.4236361990000244,
+    0.0,
+    0.18291157177222891
+  ],
+  "dev": [
+    {
+      "configuration": "gelu_tanh_128_2048",
+      "pick": "structure",
+      "oracle": "parallel",
+      "extra": 1.0465041556690924,
+      "scores": {
+        "structure": 3.5390385770337254,
+        "parallel": 3.61432003713105,
+        "fixed": 4.274095460775963
+      }
+    },
+    {
+      "configuration": "gelu_tanh_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 2.4788997808227,
+        "parallel": 1.5308390954317552,
+        "structure": 2.030386443746715
+      }
+    },
+    {
+      "configuration": "layernorm_128_2048",
+      "pick": "fixed",
+      "oracle": "fixed",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 5.444941303885545,
+        "fixed": 5.009002063164016
+      }
+    },
+    {
+      "configuration": "layernorm_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 3.0443776518143495,
+        "fixed": 3.2889395839922884
+      }
+    },
+    {
+      "configuration": "relu_128_2048",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 3.9789546550666257,
+        "parallel": 3.538323623259958
+      }
+    },
+    {
+      "configuration": "relu_4_896",
+      "pick": "fixed",
+      "oracle": "fixed",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 1.518816967686826,
+        "parallel": 1.6013657266793508
+      }
+    },
+    {
+      "configuration": "residual_layernorm_128_2048",
+      "pick": "fixed",
+      "oracle": "fixed",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 5.233015564803724,
+        "parallel": 5.568970246326726
+      }
+    },
+    {
+      "configuration": "residual_layernorm_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 2.9240611633423392,
+        "fixed": 3.704592653520514
+      }
+    },
+    {
+      "configuration": "rmsnorm_affine_128_2048",
+      "pick": "fixed",
+      "oracle": "fixed",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 4.419820131634847,
+        "parallel": 4.647294292224818
+      }
+    },
+    {
+      "configuration": "rmsnorm_affine_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 2.2056751926998426,
+        "fixed": 3.0129467511329344
+      }
+    },
+    {
+      "configuration": "sigmoid_128_2048",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 3.538323623259958,
+        "fixed": 3.9789546550666257
+      }
+    },
+    {
+      "configuration": "sigmoid_4_896",
+      "pick": "fixed",
+      "oracle": "fixed",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 1.518816967686826,
+        "parallel": 1.613271285995513
+      }
+    },
+    {
+      "configuration": "silu_128_2048",
+      "pick": "structure",
+      "oracle": "parallel",
+      "extra": 1.00729765527947,
+      "scores": {
+        "fixed": 4.274095460775963,
+        "structure": 3.5390385770337254,
+        "parallel": 3.61432003713105
+      }
+    },
+    {
+      "configuration": "silu_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 2.354917382862103,
+        "structure": 1.913453513496158,
+        "parallel": 1.5308390954317552
+      }
+    },
+    {
+      "configuration": "softmax_128_2048",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "fixed": 5.90461242734813,
+        "parallel": 5.728711240883067
+      }
+    },
+    {
+      "configuration": "softmax_4_896",
+      "pick": "pre",
+      "oracle": "pre",
+      "extra": 1.0,
+      "scores": {
+        "pre": 2.918018605388853,
+        "fixed": 3.3819109863447316
+      }
+    },
+    {
+      "configuration": "sum_reduce_4_896",
+      "pick": "parallel",
+      "oracle": "fixed",
+      "extra": 1.0226294581520559,
+      "scores": {
+        "parallel": 1.9458591122414926,
+        "fixed": 2.08598400147984
+      }
+    },
+    {
+      "configuration": "swiglu_128_2048",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "parallel": 4.066723549873089,
+        "structure": 4.620304980192558,
+        "fixed": 5.180763948846327
+      }
+    },
+    {
+      "configuration": "swiglu_4_896",
+      "pick": "parallel",
+      "oracle": "parallel",
+      "extra": 1.0,
+      "scores": {
+        "structure": 2.215146491700661,
+        "parallel": 1.7366373424462955,
+        "fixed": 2.5992222130742095
+      }
+    }
+  ]
+}
